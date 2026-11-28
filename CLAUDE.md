@@ -20,6 +20,13 @@ voz Hache de ElevenLabs, animación propia en canvas, música y efectos sintetiz
 - Horario fijo: 12:00 (mañana) y 18:00 (tarde) NY.
 - **TikTok automático (decidido por Johan 2026-11-25, REGLA PERMANENTE):** Johan elige y acepta de forma permanente lo que vidIQ exige al creador en TikTok: `privacyLevel` PUBLIC_TO_EVERYONE, `allowComment` true, `musicUsageConfirmed` true (acepta la Music Usage Confirmation; la música es sintetizada, sin copyright) e `isAiGenerated` true. Por eso la tarea SÍ programa TikTok (cuenta `_000Puwgy4IWzY2UZ1qmVOi0oEHMn5Ie0ILG`, Atlas del saber) en el mismo post de vidIQ que YouTube/IG/FB y a la misma hora (`publishAt`). Solo vale para esa cuenta y esos valores; si vidIQ pide cualquier otra decisión, avisa a Johan. Esto reemplaza la nota «TikTok NO programado».
 
+## ⚠ Selección de temas desde 2026-11-29 (decidido por Johan 2026-11-28; ANULA lo que digan PIPELINE.md, ideas.md o los prompts de las tareas sobre «animales + historia» como fórmula principal)
+- Johan: «ya es demasiado de animales, parece Animal Planet, vamos a saturar». Medición al 2026-11-28: de los 38 videos desde el 10-nov, 18 fueron de animales (47 %); en los últimos 7 días, 7 de 14 (50 %).
+- **Prioridad:** temas de ACTUALIDAD (noticias que le importen a la gente, con contexto/explicación) y CURIOSIDADES (ciencia, cómo funciona, mitos, mapas+causas, debates). Se busca en línea cada vez (WebSearch / Parallel_Search, no hace falta vidIQ).
+- **Animales: tope ocasional.** Máximo 1 video de animales por cada 7 (≈15 %) y nunca dos animales seguidos ni dos el mismo día. Si los últimos 6 videos de `datos/temas.json` ya incluyen uno, hoy NO toca animal.
+- Noticias: solo hechos verificables en ≥2 fuentes fiables, sin rumores ni tomar partido político, con ángulo educativo («qué pasó, por qué importa, contexto»). Si no se puede verificar, se cambia de tema.
+- Las fórmulas DEBATE y MAPA+CAUSAS siguen valiendo, ahora aplicadas a actualidad/curiosidades. No cambia horario ni publicación.
+
 ## Reglas de consumo y modelos (obligatorias, decididas por Johan 2026-11-10)
 - **Sonnet** coordina todo: guion, escenas, animación, integración, errores comunes, supervisión y publicación.
 - **Subagentes: solo si un script directo no basta**, máximo 2 a la vez, y SIEMPRE con `model: "haiku"` escrito explícito

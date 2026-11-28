@@ -35,9 +35,14 @@ Si en `pendientes.json` hay un video esperando aprobación de una ejecución ant
   IGRE24 tiempo medio, IGRE28 % que pasa de 3 s). Actualiza las vistas en `datos/temas.json`.
 - vidIQ: busca qué está explotando en el nicho (historia/curiosidades en español): `vidiq_instagram_tiktok_outlier_search`,
   `vidiq_outliers`, `vidiq_trending_videos`. Anota 2–3 hallazgos útiles.
-- Elige el tema: por defecto la primera idea libre de `datos/ideas.md`, salvo que los datos sugieran algo mejor.
-  No repitas un tema de `temas.json` (sí continuaciones explícitas). Alterna la fórmula respecto al último video.
-  Fórmulas ganadoras: ANIMALES+HISTORIA (compartidos), DEBATE/RANKING (comentarios), MAPA+CAUSAS (guardados).
+- **Temas (regla de Johan desde 2026-11-29, ver CLAUDE.md):** busca EN LÍNEA (WebSearch o Parallel_Search, 3–5 consultas) temas de
+  ACTUALIDAD (noticias que le importen a la gente, verificadas en ≥2 fuentes, con contexto educativo, sin rumores ni política partidista)
+  y CURIOSIDADES (ciencia, cómo funciona, mitos, mapas+causas). ANIMALES solo de forma ocasional: máx. 1 de cada 7 videos, nunca
+  dos seguidos ni dos el mismo día; mira los últimos 6 de `datos/temas.json` y si ya hay un animal, hoy no toca. Las ideas de
+  `datos/ideas.md` son solo reserva: no las uses por defecto si hay un tema de actualidad mejor.
+- Elige el tema con esos datos y los de Metricool/vidIQ si hay créditos. No repitas un tema de `temas.json` (sí continuaciones
+  explícitas). Alterna la fórmula respecto al último video.
+  Fórmulas: DEBATE/RANKING (comentarios), MAPA+CAUSAS (guardados), NOTICIA EXPLICADA, CURIOSIDAD/MITO. ANIMALES+HISTORIA queda como ocasional.
 - Reserva la idea en cuanto la elijas: márcala `[~] reservada AAAA-MM-DD` en `datos/ideas.md`, commit + push
   (así la otra ejecución del día no elige la misma). Antes de elegir, haz `git pull` para ver las reservas.
 

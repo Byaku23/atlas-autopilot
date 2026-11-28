@@ -1,6 +1,8 @@
 # Banco de ideas (ordenado por prioridad). Al usar una, márcala con [x] y la fecha.
 
-Fórmulas ganadoras según los datos (IG, oct–nov 2026):
+> **Desde 2026-11-29 (Johan):** prioridad a ACTUALIDAD y CURIOSIDADES buscadas en línea; ANIMALES solo ocasional (máx. 1 de cada 7). Ver CLAUDE.md. Este banco es solo reserva.
+
+Fórmulas ganadoras según los datos (IG, oct–nov 2026; las de animales ya se saturaron):
 - ANIMALES + HISTORIA → lo más compartido (perros 201k vistas, 2.5k compartidos; gatos 18k).
 - DEBATE / RANKING → lo más comentado (mejor general 56k vistas, 261 comentarios). Requiere una pregunta que divida de verdad.
 - MAPA + CADENA DE CAUSAS → lo más guardado (1ª Guerra Mundial 29k, 403 guardados).
