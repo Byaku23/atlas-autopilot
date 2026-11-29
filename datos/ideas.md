@@ -68,4 +68,4 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 
 - [x] 2026-11-28 (12:00 NY vía vidIQ): La deuda de Haití: la indemnización a Francia de 1825 (150 millones de francos, ordenanza de Carlos X, flota en Puerto Príncipe, pagada hasta 1947). MAPA + CAUSAS + DEBATE (¿justicia o extorsión?).
 
-- [~] reservada 2026-11-29 (mañana, 12:00 o siguiente franja NY vía vidIQ): Voyager 1 alcanza un día luz de la Tierra (18-nov-2026, 25.9 mil millones km, señal tarda 24 h, lanzada 1977, Voyager 2 en 2035). ACTUALIDAD + ESCALA/MAPA con debate (¿vale la pena explorar lo que nunca volverá?).
+- [x] 2026-11-29 (12:00 NY vía vidIQ) (mañana, 12:00 o siguiente franja NY vía vidIQ): Voyager 1 alcanza un día luz de la Tierra (18-nov-2026, 25.9 mil millones km, señal tarda 24 h, lanzada 1977, Voyager 2 en 2035). ACTUALIDAD + ESCALA/MAPA con debate (¿vale la pena explorar lo que nunca volverá?).
