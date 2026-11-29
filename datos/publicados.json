@@ -318,8 +318,11 @@
    "slug": "2026-11-29_voyager",
    "titulo": "Voyager 1 llegó a un día luz de la Tierra",
    "mp4_sha256": "ae3ae4fc2199e3800a240d7e7873f2ddc8182ffc1d7338613fe19d2fde4cb045",
-   "estado": "reservado",
-   "ts": "2026-11-29 08:56:16"
+   "estado": "programado",
+   "ts": "2026-11-29 08:56:16",
+   "plannerUrl": "vidiq:a5fb6c20-3ed8-4f0b-923f-521eff3f7d24",
+   "fecha_programada": "2026-11-29T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-11-29_voyager.mp4"
   }
  ]
 }
