@@ -10,4 +10,4 @@ Fecha 2026-11-29 (mañana). Guion: voz_texto.txt. Tema de actualidad (regla de t
 - Sin datos científicos desde 14-nov-2026 (solo portadora): NASA blog 18-nov, NASA/JPL 19-nov, Space.com, Live Science, Mashable. Arreglo anterior (2023→2024): Live Science, IFLScience.
 - Voyager 2: un día luz en nov-2035: NASA Science + Spaceflight Now.
 - ~40.000 años, a 1,7 años luz de AC+79 3888 (Gliese 445): NASA Science (Light-Day, FAQ) + Caltech Voyager 50.
-- Quitado: «51 millones de años luz», distancia en minutos de ida/vuelta del Sol; no se afirma que el fallo siga activo hoy (último dato público: sin resolver al 21-24 nov).
+- No se afirma que el fallo de datos siga activo hoy (último dato público: sin resolver al 21–24 nov); se dice solo «desde el 14 de noviembre».
