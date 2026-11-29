@@ -313,6 +313,13 @@
    "ts": "2026-11-28 13:56:11",
    "plannerUrl": "vidiq:9d217144-12dc-47b6-84a1-372ed6af166a",
    "fecha_programada": "2026-11-28T18:00:00-05:00"
+  },
+  {
+   "slug": "2026-11-29_voyager",
+   "titulo": "Voyager 1 llegó a un día luz de la Tierra",
+   "mp4_sha256": "ae3ae4fc2199e3800a240d7e7873f2ddc8182ffc1d7338613fe19d2fde4cb045",
+   "estado": "reservado",
+   "ts": "2026-11-29 08:56:16"
   }
  ]
 }
