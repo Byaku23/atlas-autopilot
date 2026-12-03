@@ -323,6 +323,13 @@
    "plannerUrl": "vidiq:a5fb6c20-3ed8-4f0b-923f-521eff3f7d24",
    "fecha_programada": "2026-11-29T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-11-29_voyager.mp4"
+  },
+  {
+   "slug": "2026-12-03_unesco",
+   "titulo": "La UNESCO declara patrimonio una alfombra que se pisa",
+   "mp4_sha256": "6135e754d85394f60f944160928e71de0792abfb283817fbebd89ef42caffa53",
+   "estado": "reservado",
+   "ts": "2026-12-03 13:57:06"
   }
  ]
 }
