@@ -328,8 +328,11 @@
    "slug": "2026-12-03_unesco",
    "titulo": "La UNESCO declara patrimonio una alfombra que se pisa",
    "mp4_sha256": "6135e754d85394f60f944160928e71de0792abfb283817fbebd89ef42caffa53",
-   "estado": "reservado",
-   "ts": "2026-12-03 13:57:06"
+   "estado": "programado",
+   "ts": "2026-12-03 13:57:06",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-5638345676507363112",
+   "fecha_programada": "2026-12-03T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-12-03_unesco.mp4"
   }
  ]
 }
