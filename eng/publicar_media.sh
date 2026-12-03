@@ -11,8 +11,10 @@ cd "$W"
 git init -q && git remote add origin "$URL"
 if git fetch -q --depth 1 origin media 2>/dev/null; then git checkout -q -b media FETCH_HEAD; else git checkout -q --orphan media; fi
 for f in "$@"; do cp "$f" .; done
-# conserva solo los 16 más recientes (por fecha de commit en el nombre: AAAA-MM-DD_...)
-ls -1 | grep -v '^\.' | sort -r | tail -n +17 | xargs -r rm -f
+# conserva 16 archivos: nunca borra lo que se está subiendo; luego los fechados (AAAA-MM-DD_...) más recientes y al final los sin fecha
+NUEVOS=$(for f in "$@"; do basename "$f"; done)
+QUEDAN=$((16 - $#))
+{ ls -1 | grep -E '^[0-9]{4}-' | sort -r; ls -1 | grep -vE '^[0-9]{4}-' | sort -r; } | grep -vxF "$NUEVOS" | tail -n +$((QUEDAN + 1)) | xargs -r -d '\n' rm -f
 git checkout -q --orphan nueva
 git add -A
 git -c user.name="Atlas Autopilot" -c user.email="noreply@anthropic.com" commit -qm "media: $(date -u +%F)"

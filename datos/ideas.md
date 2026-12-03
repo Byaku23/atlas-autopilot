@@ -70,4 +70,4 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 
 - [x] 2026-11-29 (12:00 NY vía vidIQ) (mañana, 12:00 o siguiente franja NY vía vidIQ): Voyager 1 alcanza un día luz de la Tierra (18-nov-2026, 25.9 mil millones km, señal tarda 24 h, lanzada 1977, Voyager 2 en 2035). ACTUALIDAD + ESCALA/MAPA con debate (¿vale la pena explorar lo que nunca volverá?).
 
-- [~] reservada 2026-12-03 (tarde, 18:00 NY): La UNESCO suma tradiciones vivas (Xiamen, 1-3 dic 2026): alfombras florales de México y España, jota, pesca artesanal del Magdalena, recados mayas, Maracatu. ACTUALIDAD + CULTURA con debate (¿qué tradición de tu país falta?).
+- [x] 2026-12-03 (tarde, 18:00 NY vía Metricool): La UNESCO suma tradiciones vivas (Xiamen, 1-3 dic 2026): alfombras florales de México y España, jota, pesca artesanal del Magdalena, recados mayas, Maracatu. ACTUALIDAD + CULTURA con debate (¿qué tradición de tu país falta?).
