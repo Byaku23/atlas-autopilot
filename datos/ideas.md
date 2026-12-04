@@ -72,4 +72,4 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 
 - [x] 2026-12-03 (tarde, 18:00 NY vía Metricool): La UNESCO suma tradiciones vivas (Xiamen, 1-3 dic 2026): alfombras florales de México y España, jota, pesca artesanal del Magdalena, recados mayas, Maracatu. ACTUALIDAD + CULTURA con debate (¿qué tradición de tu país falta?).
 
-- [~] reservada 2026-12-04 (mañana, 12:00 NY vía Metricool): El Niño 2026-27, el más intenso desde 1950 (OMM 3-dic), origen del nombre (pescadores peruanos, Navidad), cómo funciona y efectos en América Latina. ACTUALIDAD + MAPA+CAUSAS con debate (¿lo sientes donde vives?).
+- [x] 2026-12-04 (mañana, 12:00 NY vía Metricool): El Niño 2026-27, el más intenso desde 1950 (OMM 3-dic), origen del nombre (pescadores peruanos, Navidad), cómo funciona y efectos en América Latina. ACTUALIDAD + MAPA+CAUSAS con debate (¿lo sientes donde vives?).
