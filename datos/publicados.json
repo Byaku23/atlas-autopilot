@@ -338,8 +338,11 @@
    "slug": "2026-12-04_nino",
    "titulo": "El Niño más fuerte desde 1950: ¿por qué se llama así?",
    "mp4_sha256": "0403a451663e42d59cbbbf8307aaa591ca2c2bdf2341f76687fedf381f54d2d6",
-   "estado": "reservado",
-   "ts": "2026-12-04 08:53:07"
+   "estado": "programado",
+   "ts": "2026-12-04 08:53:07",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=7637155312778625040",
+   "fecha_programada": "2026-12-04T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-12-04_nino.mp4"
   }
  ]
 }
