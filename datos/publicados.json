@@ -348,8 +348,11 @@
    "slug": "2026-12-04_cartagena",
    "titulo": "390 cráneos bajo un anfiteatro romano",
    "mp4_sha256": "2b4c1f2592dbb46253dd84cb5f2102cc6f74f0127e2e95a29f20777b87ce76cb",
-   "estado": "reservado",
-   "ts": "2026-12-04 13:58:18"
+   "estado": "programado",
+   "ts": "2026-12-04 13:58:18",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=6556265624684937878",
+   "fecha_programada": "2026-12-04T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/cartagena.mp4"
   }
  ]
 }
