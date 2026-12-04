@@ -264,3 +264,10 @@
 3. Regeneraciones innecesarias: ninguna (1 voz, 1 render) (etapas ejecutadas: mezcla, render; reutilizadas por caché: audio)
 4. Consumo de tokens/créditos: ElevenLabs 1 voz (~1.123 créditos); vidIQ 0
 5. Publicaciones: IG+TikTok+YouTube+FB programados 2026-12-04 12:00 NY vía Metricool
+
+## 2026-12-04_cartagena — 2026-12-04 13:58
+1. Modelo principal: Sonnet 5.5
+2. Subagentes y modelos: ninguno
+3. Regeneraciones innecesarias: 1 re-render por retoque de una escena (sin regenerar voz) (etapas ejecutadas: render; reutilizadas por caché: audio, mezcla)
+4. Consumo de tokens/créditos: ElevenLabs 1 voz (~1.044 créditos); vidIQ 0
+5. Publicaciones: IG+TikTok+YouTube+FB programados 2026-12-04 18:00 NY vía Metricool
