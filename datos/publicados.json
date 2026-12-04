@@ -333,6 +333,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-5638345676507363112",
    "fecha_programada": "2026-12-03T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-12-03_unesco.mp4"
+  },
+  {
+   "slug": "2026-12-04_nino",
+   "titulo": "El Niño más fuerte desde 1950: ¿por qué se llama así?",
+   "mp4_sha256": "0403a451663e42d59cbbbf8307aaa591ca2c2bdf2341f76687fedf381f54d2d6",
+   "estado": "reservado",
+   "ts": "2026-12-04 08:53:07"
   }
  ]
 }
