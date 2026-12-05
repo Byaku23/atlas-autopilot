@@ -1,0 +1,27 @@
+import sys,json; sys.path.insert(0,'../../eng')
+from sfx import *
+J=json.load(open('ev.json')); E=J['E']; T=J['T']; DUR=J['DUR']; TRS=J['TRS']
+init(DUR,E)
+MD=[('Am',45,[57,60,64,69]),('F',41,[53,57,60,65]),('C',48,[60,64,67,72]),('G',43,[55,59,62,67])]
+setMusic(84,MD)
+trSfx(TRS,E)
+Pn(lambda: bubble(),'ded',.5); Pn(lambda: drip(),'ded',.4,.5); Pn(stamp,'hin',.5); Pn(lambda: zap(.5),'ner',.6); Pn(impact,'ner',.6)
+Pn(lambda: zap(.4),'cor',.6); Pn(lambda: clunk(),'cor',.45); Pn(stamp,'arr',.4); Pn(lambda: bell(660,2.0),'tre',.4)
+Pn(lambda: heart(),'vas',.5); Pn(lambda: pop(500),'con',.55); Pn(lambda: pop(700),'con',.4,.2); Pn(lambda: creak(.6),'enc',.4); Pn(lambda: sparkle(.8),'pli',.4)
+Pn(lambda: pop(600),'pre',.6); Pn(lambda: ping(900,.7),'teo',.4); Pn(lambda: clang(),'ran',.5); Pn(lambda: whoosh(.4),'neu',.4)
+Pn(lambda: bubble(),'sac',.5); Pn(lambda: pop(900),'aga',.55); Pn(lambda: ping(1200,.6),'est',.4); Pn(stamp,'can',.55)
+Pn(impact,'prob',.7); Pn(lambda: boom(1.0,55,.5),'prob',.5); Pn(lambda: ping(800,.5),'otro',.4); Pn(lambda: pop(700),'des',.5)
+Pn(stamp,'ven',.8); Pn(lambda: scratch(.3),'ven',.4,.1)
+Pn(lambda: whoosh(.4),'alg',.35); Pn(lambda: clunk(),'mec',.5); Pn(lambda: heart(),'vas2',.4); Pn(stamp,'pro',.7)
+Pn(lambda: gong(98,2.5),'dis',.45); Pn(lambda: chime(1100,1.0),'evo',.4); Pn(lambda: pop(800),'acc',.55)
+Pn(lambda: ping(1100,.7),'pie',.4); Pn(notif,'cmt',.8); Pn(lambda: pop(900),'cmt',.6); Pn(lambda: ping(1600,.5),'sig',.4)
+t1,t2,t3,t4,t5,t6=T[1:7]
+layer_pad(0,t1,.3,lpf=1400); layer_bass(0,t1,.22); layer_arp(0,t1,.22,step=.5)
+layer_pad(t1,t2,.3,lpf=1400); layer_drums(t1,t2,.22,'light'); bells(t1,t2,.2,seed=3)
+layer_pad(t2,t3,.3,lpf=1500); layer_arp(t2,t3,.25,step=.5); bells(t2,t3,.18,seed=5)
+layer_pad(t3,t4,.3,lpf=1100); layer_drone(t3,t4,.3); bells(t3,t4,.18,seed=7)
+layer_pad(t4,t5,.3,lpf=1300); layer_bass(t4,t5,.22); bells(t4,t5,.2,seed=9)
+layer_pad(t5,t6,.3,lpf=1300); layer_drums(t5,t6,.25,'light'); bells(t5,t6,.2,seed=11)
+layer_pad(t6,DUR,.35,lpf=1700); layer_arp(t6,DUR,.3,step=.5); layer_drums(t6,DUR,.3,'light'); bells(t6,DUR,.22,seed=15)
+duck(E['ven']-.05,E['ven']+.4,.4,.4); duck(E['pro']-.05,E['pro']+.4,.4,.4)
+save()
