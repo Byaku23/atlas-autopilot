@@ -75,3 +75,5 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 - [x] 2026-12-04 (mañana, 12:00 NY vía Metricool): El Niño 2026-27, el más intenso desde 1950 (OMM 3-dic), origen del nombre (pescadores peruanos, Navidad), cómo funciona y efectos en América Latina. ACTUALIDAD + MAPA+CAUSAS con debate (¿lo sientes donde vives?).
 
 - [x] 2026-12-04 (tarde, 18:00 NY vía Metricool): 390 cráneos bajo el anfiteatro romano de Cartagena (anunciado 2-dic-2026; ¿toma de Escipión, 209 a. C.?). ACTUALIDAD + HISTORIA + DEBATE.
+
+- [~] reservada 2026-12-05 (mañana, 12:00 NY): Dos tumbas reales mayas intactas en Guatemala (La Honradez y Chochkitam, anunciado 3-dic-2026; comal y vínculo con Teotihuacan). ACTUALIDAD + MAPA + DEBATE.
