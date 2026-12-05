@@ -6,7 +6,7 @@ function s0(t,u){
   ctx.fillStyle='#8c7040';ctx.beginPath();ctx.moveTo(0,640);for(let x=0;x<=360;x+=12)ctx.lineTo(x,470-18*Math.sin(x/60)-8*Math.sin(x/17));ctx.lineTo(360,640);ctx.closePath();ctx.fill();
   const k=eb((t-E.blo+.3)/.5);if(k>0)tr(230,430,k,0,()=>{ctx.fillStyle='#8a8a8a';ctx.strokeStyle='#cfcfcf';ctx.lineWidth=2.4;rr(-70,-60,140,90,6);ctx.fill();ctx.stroke();glyphs(0,-14,110,64,1,'#e8e8e8');});
   const a=eb((t-.3)/.5);tr(90,450,a,0,()=>{person(0,0,130,'#e8cfa0');const sw=t>E.ald?Math.sin(t*5)*.15:0;ctx.save();ctx.rotate(-.6+sw);line(0,-70,40,-95,'#e8cfa0',7);ctx.restore()});
-  TX('UN ALDEANO AVISÓ',180,70,26,'#fff',t,E.ald-.3,{w:340,out:E.blo-.1,hl:[1],hc:GD});
+  TX('UN ALDEANO AVISÓ',180,70,26,'#fff',t,E.ald-.3,{w:340,out:E.blo-.45,hl:[1],hc:GD});
   if(t>E.blo-.2)TX('DE UN BLOQUE DE GRANITO',180,70,22,GD,t,E.blo-.2,{w:340});
   if(t>E.ins-.2)tag('CON INSCRIPCIONES',180,110,14,TQ,INK,t,E.ins-.2,{})}
 // ---------- S1: mapa ----------

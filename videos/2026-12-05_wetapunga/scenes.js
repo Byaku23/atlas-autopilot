@@ -4,11 +4,11 @@ function nzmap(c,a=1){ctx.fillStyle=SEA;ctx.fillRect(0,0,360,640);mapaPaises(c,[
 // ---------- S0: el insecto más pesado ----------
 function s0(t,u){
   back(t,3);
-  weta(130,300,1.9*Math.min(1,spring(t-.1,10,5)),t);
+  weta(150,300,1.55*Math.min(1,spring(t-.1,10,5)),t);
   TX('EN NUEVA ZELANDA',180,70,24,'#fff',t,E.nz-.4,{w:340,out:E.ins+.5});
   if(t>E.ins-.2)TX('EL INSECTO MÁS PESADO',180,70,22,AM,t,E.ins-.2,{w:340,out:E.wet-.3,sh:'rgba(242,169,59,.6)'});
   if(t>E.gru-.3)TX('DE SU GRUPO EN EL MUNDO',180,110,17,'#fff',t,E.gru-.3,{w:340,out:E.wet-.3});
-  if(t>E.wet-.3){slam('WĒTĀPUNGA',180,70,36,AM,t,E.wet-.1,{st:INK,sw:8,sh:'rgba(242,169,59,.8)'});shock(130,300,t,E.wet,AM,150,4,.7)}}
+  if(t>E.wet-.3){slam('WĒTĀPUNGA',180,70,36,AM,t,E.wet-.1,{st:INK,sw:8,sh:'rgba(242,169,59,.8)'});shock(180,300,t,E.wet,AM,150,4,.7)}}
 // ---------- S1: depredadores ----------
 function s1(t,u){
   back(t,9);

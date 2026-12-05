@@ -4,8 +4,8 @@ function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-
 function s0(t,u){
   back(t,3);
   thinker(180,290,2.0*Math.min(1,spring(t-.1,10,5)),t);
-  if(t>E.hom-.2)TX('ESTE HOMBRE LLEVA',180,70,24,'#fff',t,E.hom-.2,{w:340,out:E.cab-.2});
-  if(t>E.sie-.2){const n=countV(0,7000,t,E.sie,E.sie+.9-E.sie);TX(fmtN(Math.round(n))+' AÑOS',180,70,36,AC,t,E.sie-.2,{sh:'rgba(224,149,63,.7)',out:E.cab-.2})}
+  if(t>E.hom-.2)TX('ESTE HOMBRE LLEVA',180,70,24,'#fff',t,E.hom-.2,{w:340,out:E.sie-.45});
+  if(t>E.sie-.2){const n=countV(0,7000,t,E.sie,E.sie+.9-E.sie);TX(fmtN(Math.round(n))+' AÑOS',180,70,36,AC,t,E.sie-.2,{sh:'rgba(224,149,63,.7)',out:E.cab-.5})}
   if(t>E.cab-.2){TX('CON LA CABEZA',180,70,26,'#fff',t,E.cab-.2,{w:340});TX('ENTRE LAS MANOS',180,106,28,AC,t,E.man-.4,{w:340,sh:'rgba(224,149,63,.7)'})}}
 // ---------- S1: barro y tamaño ----------
 function s1(t,u){
@@ -38,7 +38,7 @@ function s3(t,u){
 // ---------- S4: la mujer ----------
 function s4(t,u){
   back(t,22);
-  TX('JUNTO A ÉL',180,66,24,'#fff',t,E.muj-.6,{w:340,out:E.pier-.3});
+  TX('JUNTO A ÉL',180,66,24,'#fff',t,T[4]+.1,{w:340,out:E.muj-.55});
   seatedWoman(180,290,2.0*Math.min(1,spring(t-E.muj+.1,10,5)),t);
   if(t>E.muj-.3)TX('UNA MUJER SENTADA',180,66,26,TQ,t,E.muj-.3,{w:340,sh:'rgba(95,201,176,.6)'});
   if(t>E.pier-.2)tag('UNA PIERNA DOBLADA',180,470,14,AC,INK,t,E.pier-.2,{out:E.man2});
@@ -65,7 +65,7 @@ function s7(t,u){
   back(t,52);
   thinker(180,290,1.7,t);
   TX('NADIE LO SABE',180,66,32,RD,t,E.nad-.2,{w:340,out:E.mus-.2,sh:'rgba(224,74,74,.6)'});
-  if(t>E.mus-.3){TX('EL PROPIO MUSEO',180,66,22,'#fff',t,E.mus-.3,{w:340,out:E.pien-.2});TX('LO ADMITE',180,100,28,AC,t,E.mus+.2,{w:340,out:E.pien-.2});if(t>E.cla-.2)tag('SU SIGNIFICADO NO ESTÁ CLARO',180,470,13,TQ,INK,t,E.cla-.2,{out:E.pien-.2})}
+  if(t>E.mus-.3){TX('EL PROPIO MUSEO',180,66,22,'#fff',t,E.mus-.3,{w:340,out:E.sie2-.55});TX('LO ADMITE',180,100,28,AC,t,E.mus+.2,{w:340,out:E.sie2-.55});if(t>E.cla-.2)tag('SU SIGNIFICADO NO ESTÁ CLARO',180,470,13,TQ,INK,t,E.cla-.2,{out:E.sie2-.55})}
   if(t>E.sie2-.3){TX('SIETE MIL AÑOS DESPUÉS',180,66,22,'#fff',t,E.sie2-.3,{w:340});if(t>E.pien-.3)TX('¿EN QUÉ PIENSA?',180,100,28,AC,t,E.pien-.3,{w:340,sh:'rgba(224,149,63,.7)'})}
   if(t>E.pien-.1){const q=eb((t-E.pien+.1)/.35);tr(180,235,q,0,()=>{ctx.fillStyle='#0f4a40';rr(-120,-75,240,150,20);ctx.fill();ctx.strokeStyle=TQ;ctx.lineWidth=2.6;ctx.stroke();txt('SIETE MIL',0,-18,28,'#fff',{wt:'900'});txt('AÑOS',0,16,28,AC,{wt:'900'})})}}
 // ---------- S8: cierre ----------

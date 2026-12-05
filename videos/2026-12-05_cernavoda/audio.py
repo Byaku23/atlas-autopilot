@@ -21,7 +21,7 @@ Pn(lambda: pop(800),'muj',.5); Pn(lambda: sparkle(1.2),'muj',.4); Pn(lambda: pop
 for k in range(12): P(tick,E['doc']+k*.2,.22)
 Pn(lambda: stinger(50),'ras',.4); Pn(stamp,'ras',.6); Pn(lambda: pop(900),'sen',.6); Pn(lambda: chime(1250,1.2),'sen',.4); Pn(lambda: pop(700),'pie',.5)
 # S6
-Pn(lambda: stamp(),'tr6',.4,.3); Pn(lambda: pop(800),'rito',.6); Pn(lambda: sparkle(1.0),'sol',.4); Pn(lambda: pop(850),'par',.6); Pn(lambda: pop(900),'dol',.6); Pn(lambda: stinger(50),'dif',.5)
+Pn(lambda: stamp(),'tr6',.4,.3); Pn(lambda: pop(800),'rito',.6); Pn(lambda: pop(950),'sol',.6); Pn(lambda: pop(850),'par',.6); Pn(lambda: pop(900),'dol',.6); Pn(lambda: stinger(50),'dif',.5)
 # S7
 Pn(impact,'nad',.8); Pn(lambda: boom(1.0,50,.5),'nad',.5); Pn(lambda: pop(800),'mus',.5); Pn(lambda: ping(1100,.6),'cla',.5); Pn(lambda: pop(700),'pien',.6); Pn(lambda: clunk(),'pien',.4)
 # S8
