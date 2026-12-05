@@ -363,6 +363,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-8806114743127488864",
    "fecha_programada": "2026-12-05T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/tumbas_mayas.mp4"
+  },
+  {
+   "slug": "2026-12-05_geminidas",
+   "titulo": "Estrellas fugaces que vienen de un asteroide",
+   "mp4_sha256": "3f488a2ce9fb1a25d169ddfeaf590f7b2236d5882e8839349f60225d3e0f95bf",
+   "estado": "reservado",
+   "ts": "2026-12-05 13:52:17"
   }
  ]
 }
