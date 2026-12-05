@@ -77,3 +77,5 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 - [x] 2026-12-04 (tarde, 18:00 NY vía Metricool): 390 cráneos bajo el anfiteatro romano de Cartagena (anunciado 2-dic-2026; ¿toma de Escipión, 209 a. C.?). ACTUALIDAD + HISTORIA + DEBATE.
 
 - [x] 2026-12-05 (12:00 NY vía Metricool): Dos tumbas reales mayas intactas en Guatemala (La Honradez y Chochkitam, anunciado 3-dic-2026; comal y vínculo con Teotihuacan). ACTUALIDAD + MAPA + DEBATE.
+
+- [~] reservada 2026-12-05 (tarde): Las Gemínidas 2026: la lluvia de estrellas que viene de un asteroide (Faetón), máximo 13-14 dic. ACTUALIDAD + CÓMO FUNCIONA + guardados (¿sales a las 2 a. m. o duermes?).
