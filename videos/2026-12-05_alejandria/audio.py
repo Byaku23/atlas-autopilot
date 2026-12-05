@@ -1,0 +1,28 @@
+import sys,json; sys.path.insert(0,'../../eng')
+from sfx import *
+J=json.load(open('ev.json')); E=J['E']; T=J['T']; DUR=J['DUR']; TRS=J['TRS']
+init(DUR,E)
+MD=[('Em',52,[64,67,71,76]),('C',48,[60,64,67,72]),('Am',45,[57,60,64,69]),('B',47,[59,63,66,71])]
+setMusic(80,MD)
+trSfx(TRS,E)
+Pn(lambda: gong(110,3.0),'ale',.4); Pn(lambda: ping(900,.7),'egi',.45); Pn(lambda: pop(700),'cim',.5); Pn(stamp,'enor',.4); Pn(lambda: chime(1000,1.5),'tum',.5); Pn(lambda: stinger(50),'per',.45)
+Pn(lambda: pop(600),'mis',.4); Pn(lambda: ping(1100,.6),'gri',.4); Pn(lambda: clunk(),'exc',.5); Pn(lambda: pop(800),'jar',.4); Pn(lambda: bell(500,2.5),'sha',.45); Pn(lambda: chime(900,1.2),'bar',.4)
+Pn(stamp,'bas',.5); Pn(lambda: clunk(),'blo',.45); Pn(lambda: clunk(),'tun',.6); Pn(lambda: boom(1.0,55,.5),'mur',.5)
+Pn(lambda: pop(700),'exp',.4); Pn(lambda: pop(500),'alt',.6); Pn(lambda: bell(660,2.0),'fun',.45); Pn(lambda: fanfare(50,2.0),'pto',.35); Pn(stamp,'pto',.5)
+for k in range(6): P(tick,E['dos']-.2+k*.18,.3)
+Pn(lambda: pop(900),'dos',.5); Pn(lambda: sparkle(1.0),'est',.5)
+Pn(impact,'ojo',.7); Pn(lambda: boom(1.0,55,.5),'ojo',.5); Pn(stamp,'hip',.9); Pn(lambda: scratch(.3),'hip',.4,.1); Pn(lambda: pop(700),'con',.5); Pn(lambda: clunk(),'sig',.5)
+Pn(lambda: pop(600),'tbs',.6); Pn(lambda: pop(500),'sgl',.45); Pn(lambda: pop(650),'sgl',.4,.4); Pn(lambda: pop(800),'sgl',.4,.8)
+Pn(lambda: gong(98,3.0),'alj',.5); Pn(stamp,'alj',.6); Pn(lambda: ping(900,.7),'cue',.4); Pn(lambda: stinger(50),'nad',.45); Pn(lambda: boom(1.0,55,.5),'nad',.5)
+Pn(lambda: chime(1100,1.2),'cfm',.5); Pn(lambda: sparkle(1.0),'cam',.5); Pn(lambda: pop(800),'cam',.5); Pn(lambda: ping(1000,.6),'map',.4)
+Pn(lambda: heart(),'cre',.4); Pn(lambda: chime(900,1.0),'alj2',.4); Pn(notif,'cmt',.8); Pn(lambda: pop(900),'cmt',.6); Pn(lambda: ping(1600,.5),'sg2',.4)
+t1,t2,t3,t4,t5,t6=T[1:7]
+layer_pad(0,t1,.3,lpf=1100); layer_drone(0,t1,.3); layer_bass(0,t1,.22)
+layer_pad(t1,t2,.3,lpf=1100); layer_drums(t1,t2,.2,'march'); bells(t1,t2,.2,seed=3)
+layer_pad(t2,t3,.3,lpf=1100); bells(t2,t3,.2,seed=5); layer_drone(t2,t3,.3)
+layer_pad(t3,t4,.3,lpf=900); layer_drone(t3,t4,.35); bells(t3,t4,.2,seed=7)
+layer_pad(t4,t5,.3,lpf=1000); layer_drone(t4,t5,.35); bells(t4,t5,.2,seed=9)
+layer_pad(t5,t6,.3,lpf=1100); layer_bass(t5,t6,.22); bells(t5,t6,.2,seed=11)
+layer_pad(t6,DUR,.35,lpf=1500); layer_arp(t6,DUR,.3,step=.5); layer_drums(t6,DUR,.3,'light'); bells(t6,DUR,.22,seed=15)
+duck(E['hip']-.05,E['hip']+.5,.4,.4); duck(E['nad']-.05,E['nad']+.5,.4,.4)
+save()
