@@ -548,7 +548,8 @@
    "vidiqPostId": "b3a20096-d29c-476d-a00f-ba05f44404a9",
    "nota": "YouTube/IG/FB/TikTok programados 12:00 NY vía vidIQ (TikTok público, comentarios, música confirmada por regla permanente).",
    "youtubeUrl": "https://www.youtube.com/watch?v=8iCPF7KFG8E",
-   "vistas_ig": 928
+   "vistas_ig": 928,
+   "vistasIG": 939
   },
   {
    "fecha": "2026-11-27",
@@ -563,7 +564,8 @@
    "vidiqPostId": "2ec59e2b-407d-411a-be20-69c7afe94b78",
    "youtubeUrl": "https://www.youtube.com/watch?v=xvVx17cs_80",
    "nota": "YouTube/IG/FB/TikTok programados 18:00 NY vía vidIQ (TikTok público, comentarios, música confirmada por regla permanente).",
-   "vistas_ig": 287
+   "vistas_ig": 287,
+   "vistasIG": 287
   },
   {
    "fecha": "2026-11-28",
@@ -578,7 +580,8 @@
    "vidiqPostId": "ffce7422-058a-4c49-abcc-f19b26bfe473",
    "youtubeUrl": "https://www.youtube.com/watch?v=KFiXNPMpnZE",
    "nota": "YouTube/IG/FB/TikTok programados 12:00 NY vía vidIQ (TikTok público, comentarios, música confirmada por regla permanente).",
-   "vistas_ig": 1416
+   "vistas_ig": 1416,
+   "vistasIG": 1423
   },
   {
    "fecha": "2026-11-28",
@@ -592,7 +595,8 @@
    ],
    "vidiqPostId": "9d217144-12dc-47b6-84a1-372ed6af166a",
    "nota": "YouTube/IG/FB/TikTok programados 18:00 NY vía vidIQ (TikTok público, comentarios, música confirmada por regla permanente).",
-   "vistas_ig": 1312
+   "vistas_ig": 1312,
+   "vistasIG": 1313
   },
   {
    "fecha": "2026-11-29",
@@ -607,7 +611,8 @@
    "vidiqPostId": "a5fb6c20-3ed8-4f0b-923f-521eff3f7d24",
    "youtubeUrl": "https://www.youtube.com/watch?v=J9T_9Aht-lI",
    "nota": "YouTube/IG/FB/TikTok programados 12:00 NY vía vidIQ (TikTok público, comentarios, música confirmada por regla permanente).",
-   "vistas_ig": 184
+   "vistas_ig": 184,
+   "vistasIG": 184
   },
   {
    "fecha": "2026-12-03",
@@ -620,7 +625,8 @@
     "facebook"
    ],
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-5638345676507363112",
-   "nota": "Programado vía Metricool (cupo renovado el 1-dic)"
+   "nota": "Programado vía Metricool (cupo renovado el 1-dic)",
+   "vistasIG": 802
   },
   {
    "fecha": "2026-12-04",
@@ -632,7 +638,8 @@
     "youtube",
     "facebook"
    ],
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=7637155312778625040"
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=7637155312778625040",
+   "vistasIG": 187
   },
   {
    "fecha": "2026-12-04",
@@ -645,6 +652,18 @@
     "facebook"
    ],
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=6556265624684937878"
+  },
+  {
+   "fecha": "2026-12-05",
+   "tema": "Dos tumbas reales mayas intactas en Guatemala: La Honradez, comal y vínculo con Teotihuacán (actualidad + mapa + debate, ¿abrir la tumba o dejarla en paz?)",
+   "programado": "2026-12-05T12:00:00-05:00",
+   "redes": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-8806114743127488864"
   }
  ]
 }
