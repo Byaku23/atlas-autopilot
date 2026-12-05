@@ -137,6 +137,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `_cum(G)` · 2026-11-27_luisiana:17 · usos 1
 - `_cum(G)` · 2026-11-28_haiti:17 · usos 2
 - `abbey(x,y,s,c='#2a2a30')` · 2026-11-24_wojtek:91 · usos 2
+- `acostado(x,y,s,t)` · 2026-12-05_geminidas:38 · usos 1 — persona acostada mirando al cielo (silueta con borde de luz)
 - `akita(x,y,s,o={}) {al,col,eye,flip,head,rim,shade,tail}` · 2026-11-11_hachiko:7 · usos 11 — akita sentado mirando a la derecha. (0,0)=suelo. o: col, rim, tail(ángulo cola), head(inclinación), flip, al, eye
 - `akitaLie(x,y,s,o={}) {col}` · 2026-11-11_hachiko:25 · usos 1 — akita echado (cabeza sobre las patas)
 - `alfombra(x,y,R0,t,o={}) {k,rot,scat,sq}` · 2026-12-03_unesco:14 · usos 8 — alfombra floral redonda (vista cenital); k = 0..1 cuánto está construida; scat = deshecha
@@ -144,6 +145,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `anfora(x,y,s,rot=0)` · 2026-12-04_cartagena:31 · usos 2
 - `anillos(x,y,t,t0,col,n=3,r0=10,r1=120,per=1.6)` · 2026-11-17_guerra_fria:49 · usos 1 — zona de peligro con anillos
 - `antorcha(x,y,t)` · 2026-12-05_tumbasmayas:34 · usos 1
+- `ap(t,a,d=.4)` · 2026-12-05_geminidas:6 · usos 15
 - `badge(x,y,s,n,col,t,ts)` · 2026-11-16_inicio_segunda_guerra:36 · usos 2
 - `badge(x,y,s,t=0)` · 2026-11-24_wojtek:88 · usos 1
 - `balance(x,y,s,tilt,o={}) {l,r}` · 2026-11-15_gansos_roma:83 · usos 1 — balanza. (x,y)=base; tilt (rad, + = baja la derecha); l/r dibujan el contenido de cada plato
@@ -236,6 +238,8 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `castle(x,y,s,c='#1a1a22')` · 2026-11-24_wojtek:90 · usos 1
 - `castle(x,y,s,c='#1a1a22')` · 2026-11-25_bobby:79 · usos 2
 - `cav(x,y,s,ang,col,o={}) {al}` · 2026-11-12_zama:45 · usos 3 — jinete/caballería: pequeña flecha-bloque. ang=0 mira hacia arriba
+- `celular(x,y,s,on)` · 2026-12-05_geminidas:43 · usos 1
+- `cerros(t,y=470)` · 2026-12-05_geminidas:11 · usos 7
 - `cesta(x,y,s,k=1)` · 2026-12-03_unesco:46 · usos 2
 - `chain(x,y,w,k,t,col='#9aa4b8')` · 2026-11-21_napoleon_bajito:33 · usos 2 — cadena de eslabones (k 0..1 cuánto se dibuja)
 - `chev(x,y,s,col='#f1ead6')` · 2026-11-24_wojtek:89 · usos 1
@@ -245,6 +249,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `chip(x,y,s,k=1,col=GRN)` · 2026-11-29_voyager:45 · usos 1
 - `chute(x,y,s,t)` · 2026-11-20_laika:95 · usos 1 — paracaídas con cápsula
 - `cielo(t,o={}) {a,n,seed}` · 2026-11-29_voyager:9 · usos 10
+- `cielo(t,o={}) {n,seed}` · 2026-12-05_geminidas:9 · usos 9
 - `cig(x,y,s,rot=0)` · 2026-11-24_wojtek:86 · usos 1
 - `city(x,y,s,c)` · v01_perros:50 · usos 1
 - `city(t,o={}) {fire}` · 2026-11-15_gansos_roma:58 · usos 2 — decorado
@@ -266,6 +271,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `collarTag(x,y,s,t=0)` · 2026-11-25_bobby:72 · usos 1
 - `column(x,y,h,w=12,c=MARB)` · 2026-11-24_neron:50 · usos 2
 - `column(x,y,h,col='#efe6cc')` · 2026-11-26_piramides:36 · usos 2 — columna griega
+- `cometa(x,y,s,t)` · 2026-12-05_geminidas:25 · usos 4
 - `concha(x,y,s,rot=0)` · 2026-12-05_tumbasmayas:25 · usos 1
 - `corona(x,y,s,col)` · 2026-11-25_tordesillas:46 · usos 1
 - `corona(x,y,s,t)` · 2026-11-28_haiti:60 · usos 1
@@ -327,6 +333,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `envel(x,y,s,rot,col=CRM)` · 2026-11-22_jumbo:64 · usos 1
 - `envel(x,y,s,rot,col=CRM)` · 2026-11-23_winnie:51 · usos 0
 - `envel(x,y,s,rot,col=CRM)` · 2026-11-24_wojtek:51 · usos 0
+- `equis(x,y,r,k,col=PINK)` · 2026-12-05_geminidas:47 · usos 2
 - `estrella(x,y,r,t,k)` · 2026-12-04_nino:39 · usos 3
 - `europa(t,o={}) {aut,cze,ger,lblpol,pol,sov,sud}` · 2026-11-16_inicio_segunda_guerra:25 · usos 7 — mapa base: o = colores por región (null = neutro)
 - `exploradora(x,y,s,rot=0)` · 2026-12-05_tumbasmayas:15 · usos 1 — exploradora genérica (sin rostro reconocible)
@@ -356,6 +363,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `fountain(x,y,s,t=0,k=1)` · 2026-11-25_bobby:54 · usos 1 — fuente con estatua de perrito
 - `frondas(t)` · 2026-12-05_tumbasmayas:12 · usos 1
 - `gaul(x,y,s,o={}) {al,climb,col,flip,ph,rim,rot,sword}` · 2026-11-15_gansos_roma:43 · usos 6 — guerrero galo (silueta oscura, pelo largo, bigote). o: flip, ph, climb, rot, sword, torch, col, rim, al
+- `geminis(x,y,s,k)` · 2026-12-05_geminidas:33 · usos 1
 - `ger(c,aw,ae)` · 2026-11-17_guerra_fria:21 · usos 10
 - `glowStroke(col,lw,blur=10)` · 2026-11-20_laika:5 · usos 10
 - `glowStroke(col,lw,blur=10)` · 2026-11-21_bucefalo:5 · usos 5
@@ -448,9 +456,11 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `limb(x0,y0,x1,y1,w0,w1)` · 2026-11-19_pocho_chito:12 · usos 12
 - `llave(x,y,s,rot,t=0)` · 2026-11-29_voyager:43 · usos 2
 - `lluvia(x,y,s,t,k)` · 2026-12-04_nino:35 · usos 4
+- `lluvia(t,rx,ry,n,o={}) {R,a,per,w}` · 2026-12-05_geminidas:19 · usos 6 — lluvia que sale de un radiante (rx,ry)
 - `loco(x,y,s,o={}) {flip,lux,t}` · 2026-11-22_jumbo:39 · usos 2 — locomotora de perfil mirando a la izquierda. (0,0)=riel, frente en x=-92. o: flip, t, lux (0..1 faro)
 - `loco(x,y,s,o={}) {flip,lux,t}` · 2026-11-23_winnie:26 · usos 1 — locomotora de perfil mirando a la izquierda. (0,0)=riel, frente en x=-92. o: flip, t, lux (0..1 faro)
 - `loco(x,y,s,o={}) {flip,lux,t}` · 2026-11-24_wojtek:26 · usos 0 — locomotora de perfil mirando a la izquierda. (0,0)=riel, frente en x=-92. o: flip, t, lux (0..1 faro)
+- `luna(x,y,r)` · 2026-12-05_geminidas:36 · usos 2
 - `lyre(x,y,s,rot=0)` · 2026-11-24_neron:31 · usos 1 — lira
 - `man(x,y,s,o={}) {armL,armR,fill,flip,hat,lie,ph,rim}` · 2026-11-19_pocho_chito:39 · usos 10
 - `man(x,y,s,o={}) {al,arm,belts,coat,flip,hat,hatS,hs,ph,skin}` · 2026-11-21_napoleon_bajito:7 · usos 13 — hombre de silueta sin rostro (pies en 0, ~80 de alto). o: coat, hat('bic'|'shako'|'none'), hs (alto relativo), hatS, ph, flip, al, arm, t, rim, skin
@@ -470,6 +480,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `medal(x,y,s,rot=0,col='#f0c040')` · 2026-11-26_stubby:64 · usos 1 — medalla
 - `medal(x,y,s,q=1)` · 2026-11-28_reckless:44 · usos 1
 - `meridiano(c,lon,p,col,lw=3,o={}) {dash,glow,t,wob}` · 2026-11-25_tordesillas:19 · usos 11 — meridiano: p = progreso de arriba a abajo; o.wob = ondulación; o.dash
+- `meteoro(x,y,ang,len,a=1,col=OR,w=3)` · 2026-12-05_geminidas:16 · usos 7 — un meteoro: cabeza en (x,y), viene en dirección ang
 - `mitad(c,l0,l1,col,a,o) {dash,wob}` · 2026-11-25_tordesillas:17 · usos 10 — mitad del mundo a la izquierda/derecha de un meridiano (lon0) hasta lon1
 - `mitades(c,a,b=1)` · 2026-11-25_tordesillas:60 · usos 4
 - `moneda(x,y,s,t,ph=0)` · 2026-11-25_tordesillas:53 · usos 1
@@ -507,6 +518,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `nb(a,b,t)` · 2026-12-03_unesco:5 · usos 34
 - `nb(a,b,t)` · 2026-12-04_cartagena:5 · usos 15
 - `nb(a,b,t)` · 2026-12-04_nino:7 · usos 36
+- `nb(a,b,t)` · 2026-12-05_geminidas:5 · usos 22
 - `nb(a,b,t)` · 2026-12-05_tumbasmayas:5 · usos 18
 - `nero(x,y,s,o={}) {al,flip}` · 2026-11-24_neron:17 · usos 6 — emperador: toga morada, corona de laurel y franja dorada
 - `nevera(x,y,s,open=0)` · 2026-11-29_voyager:38 · usos 1
@@ -519,6 +531,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `nota(x,y,s,col)` · 2026-12-03_unesco:33 · usos 3
 - `nube(x,y,s,col='#dfe9f5')` · 2026-12-04_nino:34 · usos 1
 - `oatBowl(x,y,s,t,o={}) {gold}` · 2026-11-16_caballo_caligula:53 · usos 1
+- `ojo(x,y,s,abre,pup)` · 2026-12-05_geminidas:44 · usos 2
 - `olas(y,col,t,amp,sp)` · 2026-12-04_nino:45 · usos 3
 - `olla(x,y,s,t)` · 2026-12-03_unesco:34 · usos 2
 - `ondas(x,y,t,col,dir=1,n=4,sp=1,R0=60)` · 2026-11-29_voyager:28 · usos 2
@@ -612,6 +625,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `rect0(x,y,w,h,c)` · 2026-11-28_reckless:6 · usos 4
 - `red(x,y,w,h,k,t)` · 2026-12-03_unesco:44 · usos 2
 - `reloj(x,y,r,k,lab,col=GOLD)` · 2026-11-29_voyager:30 · usos 3
+- `reloj(x,y,r,hora)` · 2026-12-05_geminidas:45 · usos 1
 - `rey(x,y,s,col,cc,t,ph=0)` · 2026-11-25_tordesillas:49 · usos 7 — rey: persona + corona
 - `rey(x,y,s,t,ph=0)` · 2026-11-28_haiti:61 · usos 1
 - `rib(pts,w0,w1)` · 2026-11-10_animales_guerra:16 · usos 1 — cinta con grosor variable a lo largo de una polilínea (trompa, cola...)
@@ -626,6 +640,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `rifle(x,y,s,fire=0)` · 2026-11-28_reckless:41 · usos 1
 - `ring(x,y,r,v,col,lw=9)` · 2026-11-15_mundo_hombres:60 · usos 1 — anillo de porcentaje
 - `ring(x,y,r,v,col,lw=9)` · 2026-11-15_mundo_mujeres:60 · usos 2 — anillo de porcentaje
+- `roca(x,y,r,rot=0,o={}) {glow}` · 2026-12-05_geminidas:22 · usos 7
 - `rocket(x,y,s,t,fl=1)` · 2026-11-20_laika:54 · usos 1 — cohete R-7
 - `ruler(x,y,w,h,col,n=10)` · 2026-11-21_napoleon_bajito:20 · usos 2 — regla horizontal. x,y esquina izq, w largo (px), col, ticks
 - `ruta(c,G,p,col,lw=3.2,o={}) {a,dash,t}` · 2026-11-18_vuelta_mundo:20 · usos 17 — ruta con progreso p (0..1): devuelve [x,y,ang] de la punta
@@ -688,6 +703,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `sl(s,x,y,sz,col,t,ts,o={})` · 2026-11-28_haiti:10 · usos 1
 - `sl(s,x,y,sz,col,t,ts,o={})` · 2026-11-29_voyager:7 · usos 3
 - `sl(s,x,y,sz,col,t,ts,o={})` · 2026-12-04_nino:47 · usos 5
+- `sl(s,x,y,sz,col,t,ts)` · 2026-12-05_geminidas:8 · usos 4
 - `sled(x,y,s,o={}) {flip,lean}` · 2026-11-17_togo_balto:52 · usos 2 — trineo con musher; (x,y)=suelo bajo el trineo. o: lean
 - `sm(P,n=8) {push}` · 2026-11-18_vuelta_mundo:14 · usos 8 — spline Catmull-Rom en coordenadas geográficas
 - `sm(P,n=8) {push}` · 2026-11-19_bolivia_mar:14 · usos 0 — spline Catmull-Rom en coordenadas geográficas
@@ -699,6 +715,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `snowGround(y,t,sp=0)` · 2026-11-17_togo_balto:46 · usos 8
 - `sol(x,y,r,t)` · 2026-11-29_voyager:16 · usos 1
 - `sol(x,y,s,t,k)` · 2026-12-04_nino:36 · usos 3
+- `sol(x,y,r,t)` · 2026-12-05_geminidas:29 · usos 1
 - `soldado(x,y,s,col,o={}) {arma,casco,crin,escudo,flip,sinCasco}` · 2026-12-04_cartagena:22 · usos 4 — guerrero genérico (silueta con casco, sin rostro reconocible)
 - `sombrilla(x,y,r,t)` · 2026-12-03_unesco:40 · usos 1
 - `sonda(x,y,s,rot=0,t=0,o={}) {glow}` · 2026-11-29_voyager:18 · usos 13 — sonda Voyager (disco hacia la izquierda = apunta a la Tierra). s=escala, rot=giro
@@ -749,15 +766,18 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `T2(s,x,y,sz,col,o={})` · 2026-11-29_voyager:8 · usos 23
 - `T2(s,x,y,sz,col,o={})` · 2026-12-03_unesco:7 · usos 7
 - `T2(s,x,y,sz,col,o={})` · 2026-12-04_cartagena:7 · usos 15
+- `T2(s,x,y,sz,col,o={})` · 2026-12-05_geminidas:7 · usos 7
 - `T2(s,x,y,sz,col,o={})` · 2026-12-05_tumbasmayas:7 · usos 9
 - `tablet(x,y,s,c)` · v01_perros:51 · usos 1
 - `tailAng(o) {amp,bias,spd,t}` · 2026-11-12_perros_cola:26 · usos 1 — o: {t, bias, amp, spd, gauge(0..1), gcol, look, al, flip}
 - `tambor(x,y,s,hit=0)` · 2026-12-03_unesco:37 · usos 1
 - `tarjeta(x,y,w,h,col)` · 2026-12-03_unesco:51 · usos 2
 - `tarjeta(x,y,w,h,col)` · 2026-12-04_cartagena:35 · usos 7
+- `tarjeta(x,y,w,h,col,o={}) {st}` · 2026-12-05_geminidas:35 · usos 10
 - `team(x,y,s,t,n,o={}) {fill,lead,sled,spd}` · 2026-11-17_togo_balto:57 · usos 3 — equipo: n perros en fila hacia la derecha, trineo detrás. (x,y)=suelo del perro líder. o: ph, lead (relleno del líder), fill
 - `teddy(x,y,s,o={}) {col,rot}` · 2026-11-23_winnie:21 · usos 2 — osito de peluche (centro en x,y)
 - `teddy(x,y,s,o={}) {col,rot}` · 2026-11-24_wojtek:21 · usos 0 — osito de peluche (centro en x,y)
+- `telescopio(x,y,s)` · 2026-12-05_geminidas:42 · usos 1
 - `temple(x,y,s,t,o={}) {col,light}` · 2026-11-15_gansos_roma:63 · usos 4
 - `temple(x,y,s,c=MARB)` · 2026-11-24_neron:51 · usos 1
 - `tent(x,y,s,col='#c9a46a')` · 2026-11-24_neron:58 · usos 1
@@ -779,6 +799,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `thermo(x,y,h,v,t)` · 2026-11-20_laika:74 · usos 1 — termómetro
 - `thick(C,w)` · v01_perros:43 · usos 1 — signo de interrogación (contorno grueso) y cabeza de lobo -> morph
 - `tierra(x,y,r,t=0)` · 2026-11-29_voyager:11 · usos 4
+- `tierra(x,y,r,t=0)` · 2026-12-05_geminidas:26 · usos 1
 - `tomb(x,y,s,o={}) {col,cross}` · 2026-11-25_bobby:25 · usos 5 — lápida (base en y). o: cross
 - `topEl(x,y,s,ang,o={}) {al,col,team,tr}` · 2026-11-12_zama:36 · usos 1 — elefante en vista cenital. ang=0 mira hacia abajo (+y)
 - `torch(x,y,s,t,a=1)` · 2026-11-15_gansos_roma:11 · usos 6
@@ -828,6 +849,7 @@ Para usar una pieza: copia SOLO esa función del `assets.js` indicado (lee desde
 - `TX(s,x,y,sz,col,t,t0,oo={})` · 2026-12-03_unesco:3 · usos 49
 - `TX(s,x,y,sz,col,t,t0,oo={})` · 2026-12-04_cartagena:3 · usos 25
 - `TX(s,x,y,sz,col,t,t0,oo={})` · 2026-12-04_nino:3 · usos 43
+- `TX(s,x,y,sz,col,t,t0,oo={})` · 2026-12-05_geminidas:3 · usos 46
 - `TX(s,x,y,sz,col,t,t0,oo={})` · 2026-12-05_tumbasmayas:3 · usos 28
 - `unit(x,y,w,h,col,o={}) {al,dx,dy,edge,rot}` · 2026-11-12_zama:29 · usos 12 — bloque de infantería: rectángulo con borde y filas de escudos. o: al, shake
 - `usMap(fill,edge)` · 2026-11-13_paralelo42:20 · usos 5

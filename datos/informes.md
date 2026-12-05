@@ -278,3 +278,10 @@
 3. Regeneraciones innecesarias: ninguna (1 voz, 1 render) (etapas ejecutadas: mezcla, render; reutilizadas por caché: audio)
 4. Consumo de tokens/créditos: ElevenLabs 1 voz (~995 créditos); vidIQ 0 (sin créditos hasta el 10-dic, sin búsqueda de tendencias)
 5. Publicaciones: IG+TikTok+YouTube+FB programados 2026-12-05 12:00 NY vía Metricool
+
+## 2026-12-05_geminidas — 2026-12-05 13:52
+1. Modelo principal: Sonnet 5.5
+2. Subagentes y modelos: ninguno
+3. Regeneraciones innecesarias: ninguna (1 voz, 1 render) (etapas ejecutadas: mezcla, render; reutilizadas por caché: audio)
+4. Consumo de tokens/créditos: ElevenLabs 1 voz (~1.124 créditos); vidIQ 0
+5. Publicaciones: IG+TikTok+YouTube+FB programados 2026-12-05 18:00 NY vía Metricool
