@@ -48,3 +48,10 @@ Decisión de Johan: no seguir con el formato JSON; conservar solo la biblioteca.
 - Queda: `catalogo/biblioteca.js` (`llanuraNoche`, `hoguera`), opcional, se carga desde `index.html`. Referencias en `CLAUDE.md` y `PIPELINE.md`.
 - Retirado: intérprete, compilador, registro y pruebas JSON. Siguen en el historial de git (commit `4706d38`) por si hicieran falta.
 - No se tocó `eng/`, `producir.sh`, los videos, las tareas programadas ni la publicación. Revertir: quitar `catalogo/biblioteca.js` y las líneas añadidas en `CLAUDE.md` y `PIPELINE.md`.
+
+# Banco de videos de reserva conectado a las tareas diarias (2026-12-06)
+
+Johan avisó de que las tareas «Atlas video mañana» y «Atlas video tarde» no sabían del banco de 50 videos.
+- Nuevo: `datos/banco.json`, `eng/banco.py`, rama `banco` (50 MP4 + portada + txt, 332 MB), bloque «BANCO DE VIDEOS TERMINADOS» en `CLAUDE.md`. Video 24 (tumbas mayas) marcado ya publicado.
+- Las dos tareas programadas llevan un paso 0 en su prompt: si queda banco, publicar el siguiente en vez de producir; si no, producción normal. Modelo sin cambios (Sonnet).
+- Revertir: quitar el bloque de `CLAUDE.md`, borrar `eng/banco.py` y `datos/banco.json`, y devolver el prompt de las tareas (el original empieza «Eres el productor automático…»).
