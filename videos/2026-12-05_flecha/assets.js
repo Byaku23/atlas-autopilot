@@ -1,0 +1,11 @@
+// ===== Reserva 36 · Flecha en el pecho — recursos =====
+const GLD='#d49a5a',GLD2='#f0c88a',RED2='#d8452f',CYN='#7fd0e0',INK='#140a06',BONE='#efe6cf',PNK='#ff6fa8';
+CAP.acc=GLD;
+const TEX=mapaCargar('../../catalogo/mapa/blue_marble.jpg',[-182.76,172.6,90,-62.97]);
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(20,10,6,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(200,120,70,.14)'){bg('#120c08','#34261c');glow(80,140,260,tint);glow(300,520,240,'rgba(212,154,90,.08)');dust(t,40,'rgba(240,225,200,.3)',seed,6,1.2,.35)}
+function ribs(x,y,s,t,arrow=1){tr(x,y,s,0,()=>{ctx.strokeStyle=BONE;ctx.lineWidth=7;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(0,-70);ctx.lineTo(0,70);ctx.stroke();for(let i=0;i<5;i++){const yy=-50+i*22,w=60-Math.abs(i-1.5)*6;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(0,yy);ctx.quadraticCurveTo(-w,yy-8,-w+8,yy+24);ctx.moveTo(0,yy);ctx.quadraticCurveTo(w,yy-8,w-8,yy+24);ctx.stroke()}
+ if(arrow>0){ctx.save();ctx.globalAlpha=Math.min(1,arrow);ctx.strokeStyle='#8a5a30';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(60,-110);ctx.lineTo(18,-20);ctx.stroke();ctx.fillStyle='#6a7078';ctx.beginPath();ctx.moveTo(10,-8);ctx.lineTo(26,-24);ctx.lineTo(18,-34);ctx.closePath();ctx.fill();ctx.restore()}})}
+function mound(x,y,s,t){tr(x,y,s,0,()=>{ctx.fillStyle='#5a4a2a';ctx.strokeStyle='#2a2010';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(-150,60);ctx.quadraticCurveTo(0,-110,150,60);ctx.closePath();ctx.fill();ctx.stroke();ctx.fillStyle='#6a8a3a';ctx.beginPath();ctx.moveTo(-120,20);ctx.quadraticCurveTo(0,-95,120,20);ctx.quadraticCurveTo(0,-60,-120,20);ctx.fill()})}
+function skel(x,y,s,rot,t,col=BONE){tr(x,y,s,rot,()=>{circ(-34,0,10,col,'#a8996a',2);ctx.strokeStyle=col;ctx.lineWidth=6;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-22,0);ctx.lineTo(30,0);ctx.moveTo(-8,0);ctx.lineTo(-4,-14);ctx.moveTo(6,0);ctx.lineTo(10,-14);ctx.moveTo(30,0);ctx.lineTo(54,-6);ctx.moveTo(30,0);ctx.lineTo(54,8);ctx.stroke()})}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(212,154,90,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}

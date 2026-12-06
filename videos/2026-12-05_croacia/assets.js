@@ -1,0 +1,12 @@
+// ===== Reserva 30 · Estructura sumergida de Croacia — recursos =====
+const GLD='#d9b25a',GLD2='#ecc875',RED2='#e0503a',CYN='#6fd8e8',INK='#04121c',CRM='#f5ecd0',PNK='#ff6fa8',WOOD='#8a5a2a',STN='#a9a79c';
+CAP.acc=GLD;
+const TEX=mapaCargar('../../catalogo/mapa/blue_marble.jpg',[-182.76,172.6,90,-62.97]);
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(4,18,28,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(40,140,190,.2)'){bg('#03101a','#0c3a52');glow(80,140,260,tint);glow(300,520,240,'rgba(217,178,90,.08)');dust(t,50,'rgba(200,235,245,.35)',seed,6,1.2,.4)}
+function logs(x,y,s,t,n=6,k=1){tr(x,y,s,0,()=>{for(let i=0;i<n;i++){const a=eb(cl(k*n-i,0,1));if(a<=0)continue;ctx.save();ctx.globalAlpha=a;ctx.fillStyle=i%2?WOOD:'#9a6a34';ctx.strokeStyle='#4a2a0a';ctx.lineWidth=2;rr(-110,i*16-40,220,13,6);ctx.fill();ctx.stroke();circ(-110,i*16-33,6.5,'#c99a5a','#4a2a0a',1.5);circ(110,i*16-33,6.5,'#c99a5a','#4a2a0a',1.5);ctx.restore()}})}
+function stoneBlocks(x,y,s,t,k=1){tr(x,y,s,0,()=>{const rows=[[-100,-70,40,5],[-100,-30,22,5]];for(let r=0;r<3;r++)for(let c=0;c<5-r;c++){const a=eb(cl(k*12-(r*5+c),0,1));if(a<=0)continue;ctx.save();ctx.globalAlpha=a;ctx.fillStyle=r%2?'#b8b6ab':STN;ctx.strokeStyle='#6a685e';ctx.lineWidth=2;rr(-100+c*40+r*20,-r*28-28,40,28,3);ctx.fill();ctx.stroke();ctx.restore()}})}
+function shard(x,y,s,t,rot=0){tr(x,y,s,rot,()=>{ctx.fillStyle='#b5683a';ctx.strokeStyle='#7a3a1a';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-36,-18);ctx.lineTo(30,-28);ctx.lineTo(40,10);ctx.lineTo(0,30);ctx.lineTo(-30,18);ctx.closePath();ctx.fill();ctx.stroke();ctx.strokeStyle='#5a2a0a';ctx.lineWidth=2;for(let i=0;i<3;i++){ctx.beginPath();ctx.moveTo(-26+i*4,-8+i*9);ctx.lineTo(26+i*3,-14+i*9);ctx.stroke()}})}
+function blade(x,y,s,t,rot=0){tr(x,y,s,rot,()=>{ctx.fillStyle='#8a97a0';ctx.strokeStyle='#4a5560';ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(-50,0);ctx.quadraticCurveTo(-10,-18,52,-3);ctx.quadraticCurveTo(0,14,-50,0);ctx.closePath();ctx.fill();ctx.stroke()})}
+function waves(y,t,a=.5){ctx.strokeStyle='rgba(140,210,235,'+a+')';ctx.lineWidth=3;for(let r=0;r<3;r++){ctx.beginPath();for(let x=-10;x<=370;x+=10){const yy=y+r*14+Math.sin(x*.05+t*2+r)*5;x<=-10?ctx.moveTo(x,yy):ctx.lineTo(x,yy)}ctx.stroke()}}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(217,178,90,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}
