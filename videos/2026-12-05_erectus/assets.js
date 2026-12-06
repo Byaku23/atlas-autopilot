@@ -1,0 +1,10 @@
+// ===== Reserva 29 · Homo erectus en la selva — recursos =====
+const GLD='#f0c060',GLD2='#f6d283',RED2='#e0503a',CYN='#7fe0d0',INK='#07130c',CRM='#f5ecd0',PNK='#ff6fa8',GRN='#4fae5a',BON='#efe6cf';
+CAP.acc=GLD;
+const TEX=mapaCargar('../../catalogo/mapa/blue_marble.jpg',[-182.76,172.6,90,-62.97]);
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(7,19,12,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(79,174,90,.16)'){bg('#06120b','#16301f');glow(80,140,260,tint);glow(300,520,240,'rgba(240,192,96,.08)');dust(t,40,'rgba(245,236,208,.3)',seed,6,1.2,.35)}
+function tooth(x,y,s,t,rot=0){tr(x,y,s,rot,()=>{ctx.fillStyle=BON;ctx.strokeStyle='#a8996a';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-30,-28);ctx.quadraticCurveTo(0,-40,30,-28);ctx.quadraticCurveTo(38,0,22,26);ctx.quadraticCurveTo(16,52,8,52);ctx.quadraticCurveTo(0,30,-8,52);ctx.quadraticCurveTo(-16,52,-22,26);ctx.quadraticCurveTo(-38,0,-30,-28);ctx.closePath();ctx.fill();ctx.stroke();ctx.strokeStyle='rgba(168,153,106,.6)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-14,-20);ctx.quadraticCurveTo(0,-10,14,-20);ctx.stroke()})}
+function palm(x,y,s,t,col=GRN){tr(x,y,s,Math.sin(t*1.5+x)*.03,()=>{ctx.strokeStyle='#6b4a2a';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(10,-40,0,-80);ctx.stroke();for(let i=0;i<6;i++){const a=-Math.PI/2+(i-2.5)*.55;ctx.strokeStyle=col;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(0,-80);ctx.quadraticCurveTo(Math.cos(a)*35,-80+Math.sin(a)*30-10,Math.cos(a)*62,-80+Math.sin(a)*52+24);ctx.stroke()}})}
+function acacia(x,y,s,t){tr(x,y,s,0,()=>{ctx.strokeStyle='#6b4a2a';ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,-50);ctx.stroke();ctx.fillStyle='#8aa34a';ctx.beginPath();ctx.ellipse(0,-58,48,14,0,0,Math.PI*2);ctx.fill()})}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(240,192,96,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}
