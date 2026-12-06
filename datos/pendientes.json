@@ -1,3 +1,11 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "carpeta": "videos/2026-12-06_hera_dimorphos",
+   "tema": "Hera revela el cráter de DART en Dimorphos",
+   "estado": "guion verificado listo; falta voz (ElevenLabs sin créditos, 21 restantes de 1150 necesarios), escenas, render y publicación",
+   "fecha": "2026-12-06",
+   "aviso": "2026-12-06 08:5x NY"
+  }
+ ]
 }
