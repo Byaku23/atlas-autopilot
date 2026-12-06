@@ -79,3 +79,5 @@ Fórmulas ganadoras según los datos (IG, oct–nov 2026):
 - [x] 2026-12-05 (12:00 NY vía Metricool): Dos tumbas reales mayas intactas en Guatemala (La Honradez y Chochkitam, anunciado 3-dic-2026; comal y vínculo con Teotihuacan). ACTUALIDAD + MAPA + DEBATE.
 
 - [x] 2026-12-05 (18:00 NY vía Metricool): Las Gemínidas 2026: la lluvia de estrellas que viene de un asteroide (Faetón), máximo 13-14 dic. ACTUALIDAD + CÓMO FUNCIONA + guardados (¿sales a las 2 a. m. o duermes?).
+
+- [~] reservada 2026-12-06 (mañana, 12:00 NY vía Metricool): Hera (ESA) revela el cráter del asteroide Dimorphos tras el choque de DART (2022): cráter del tamaño de un estadio, gira caóticamente, cientos de rocas alrededor. ACTUALIDAD + CÓMO FUNCIONA + debate (¿defensa planetaria o jugar con el cielo?).
