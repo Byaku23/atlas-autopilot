@@ -20,7 +20,7 @@ este repositorio. Trabaja en español. Usa una lista de tareas (TaskCreate) con 
 - Metricool: brandId/blogId `7523723`, zona horaria America/New_York. Redes: Instagram (cuenta Atlas del saber,
   antes @zoelara__), TikTok (antes @larazoe__), YouTube (canal UC_jviohrsCwGW1CXN9a7Q6A), Facebook (solo la PÁGINA de Atlas del saber, id 901061146421888; nunca el perfil personal).
 - Voz: ElevenLabs "Hache Voz Comercial LATAM", voice_id `7wYVohVK7cr2fX4431vj`, modelo `eleven_multilingual_v2`.
-- Formato: vertical 720×1280, 30 fps, 60–100 s de voz (150–240 palabras).
+- Formato: vertical 30 fps; se dibuja a 720×1280 y `eng/go.sh` entrega 1080×1920 (Instagram comprimía muy fuerte los 720p),  60–100 s de voz (150–240 palabras).
 
 ## Paso 0 — Preparar
 ```
