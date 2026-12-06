@@ -1,0 +1,5 @@
+Cuenta destino: Atlas del saber (NO publicado)
+Título: Alejandría: ¿aparece la tumba perdida de un rey?
+Texto: Hallaron los cimientos de un edificio enorme en el antiguo barrio real de Alejandría. Podrían ser de la tumba de Ptolomeo IV, pero es solo una hipótesis. ¿Crees que algún día aparecerá la tumba de Alejandro Magno? #historia #egipto #alejandría #arqueología #curiosidades
+Fuentes: Archaeology Magazine; Ahram Online (ver guiones_pendientes_de_voz.md, guion 5). Es hipótesis, no hecho; no se afirma que sea la tumba de Alejandro.
+Nota: mapa real (satélite NASA, 2576 px): el zoom a Alejandría se ve suave; los bordes sí son nítidos.
