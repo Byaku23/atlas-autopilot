@@ -5,4 +5,4 @@ python3 "$(dirname $0)/render.py" 0 $H "$D/fr" "$D/index.html" > "$D/r1.log" 2>&
 python3 "$(dirname $0)/render.py" $H $N "$D/fr" "$D/index.html" > "$D/r2.log" 2>&1 &
 wait
 C=$(ls "$D/fr" | wc -l); if [ "$C" -lt "$N" ]; then echo "FALTAN CUADROS $C/$N"; exit 1; fi
-cd "$D" && ffmpeg -y -hide_banner -loglevel error -framerate 30 -i fr/%04d.png -i mezcla.wav -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "$NAME.mp4" && rm -rf fr && echo "VIDEO OK $NAME" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$NAME.mp4"
+cd "$D" && ffmpeg -y -hide_banner -loglevel error -framerate 30 -i fr/%04d.png -i mezcla.wav -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -preset slow -crf 18 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "$NAME.mp4" && rm -rf fr && echo "VIDEO OK $NAME" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$NAME.mp4"
