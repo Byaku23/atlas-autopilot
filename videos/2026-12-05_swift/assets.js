@@ -1,0 +1,10 @@
+// ===== Reserva 42 · Swift — recursos =====
+const GLD='#7ab0f0',GLD2='#bcd8ff',RED2='#e0503a',CYN='#7fd0e0',INK='#060a14',PNK='#ff6fa8',ORG='#ffb347';
+CAP.acc=GLD;
+const TEX=mapaCargar('../../catalogo/mapa/blue_marble.jpg',[-182.76,172.6,90,-62.97]);
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(6,10,20,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(100,140,220,.14)'){bg('#050810','#141e36');glow(80,140,260,tint);glow(300,520,240,'rgba(122,176,240,.08)');stars&&stars(t,60,seed);dust(t,30,'rgba(230,240,255,.3)',seed,6,1.2,.35)}
+function sat(x,y,s,t,rot=0,fire=0){tr(x,y,s,rot,()=>{if(fire>0){glow(0,0,90,`rgba(255,140,40,${.5*fire})`)}ctx.fillStyle='#9aa4b0';ctx.strokeStyle='#4a5260';ctx.lineWidth=3;rr(-22,-18,44,36,4);ctx.fill();ctx.stroke();ctx.fillStyle='#3a6ac0';rr(-86,-10,56,20,2);ctx.fill();rr(30,-10,56,20,2);ctx.fill();ctx.strokeStyle='#8ab0f0';ctx.lineWidth=1.5;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(-86+i*14,-10);ctx.lineTo(-86+i*14,10);ctx.moveTo(30+i*14,-10);ctx.lineTo(30+i*14,10);ctx.stroke()}circ(0,22,6,'#d8d8d8','#4a5260',2);if(fire>0){ctx.fillStyle=`rgba(255,${120+80*fire},40,${.8*fire})`;ctx.beginPath();ctx.moveTo(-18,-22);ctx.quadraticCurveTo(0,-90*fire-20,18,-22);ctx.fill()}})}
+function burst(x,y,s,t){tr(x,y,s,0,()=>{for(let i=0;i<10;i++){const a=i*Math.PI/5+t;ctx.strokeStyle=i%2?ORG:'#fff';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(Math.cos(a)*14,Math.sin(a)*14);ctx.lineTo(Math.cos(a)*(40+10*Math.sin(t*6+i)),Math.sin(a)*(40+10*Math.sin(t*6+i)));ctx.stroke()}circ(0,0,10,'#fff')})}
+function earth(x,y,s,t){tr(x,y,s,0,()=>{const g=ctx.createRadialGradient(-20,-20,10,0,0,100);g.addColorStop(0,'#5aa0e0');g.addColorStop(1,'#14407a');ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,100,0,Math.PI*2);ctx.fill();ctx.strokeStyle='rgba(160,210,255,.5)';ctx.lineWidth=6;ctx.beginPath();ctx.arc(0,0,106,0,Math.PI*2);ctx.stroke()})}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(122,176,240,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}

@@ -1,0 +1,9 @@
+// ===== Reserva 43 · Gran Cañón y Japón — recursos =====
+const GLD='#e0a060',GLD2='#f8d4a0',RED2='#d8503a',CYN='#7fd0e0',INK='#140a06',PNK='#ff6fa8',ORG='#ffb347';
+CAP.acc=GLD;
+const TEX=mapaCargar('../../catalogo/mapa/blue_marble.jpg',[-182.76,172.6,90,-62.97]);
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(20,10,6,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(220,140,80,.14)'){bg('#120c08','#3a2a20');glow(80,140,260,tint);glow(300,520,240,'rgba(224,160,96,.08)');dust(t,40,'rgba(245,230,215,.3)',seed,6,1.2,.35)}
+function canyon(x,y,s,t){tr(x,y,s,0,()=>{const g=ctx.createLinearGradient(0,-60,0,80);g.addColorStop(0,'#e8a060');g.addColorStop(.5,'#c06a38');g.addColorStop(1,'#6a2a18');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(-150,-60);ctx.lineTo(-110,-60);ctx.lineTo(-90,-20);ctx.lineTo(-60,0);ctx.lineTo(-40,30);ctx.lineTo(-20,50);ctx.lineTo(0,80);ctx.lineTo(20,50);ctx.lineTo(40,30);ctx.lineTo(60,0);ctx.lineTo(90,-20);ctx.lineTo(110,-60);ctx.lineTo(150,-60);ctx.lineTo(150,100);ctx.lineTo(-150,100);ctx.closePath();ctx.fill();ctx.strokeStyle='#4a1a0c';ctx.lineWidth=3;ctx.stroke();ctx.strokeStyle='#4aa0d8';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(-20,82);ctx.lineTo(20,82);ctx.stroke()})}
+function plates(x,y,s,t,k=1){tr(x,y,s,0,()=>{ctx.fillStyle='#4a6a8a';rr(-150,0,300,50,6);ctx.fill();ctx.fillStyle='#8a5a3a';rr(-150,-40,100,40,6);ctx.fill();rr(50,-40,100,40,6);ctx.fill();ctx.strokeStyle=ORG;ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-40,-60);ctx.lineTo(-40-60*k,-60);ctx.moveTo(40,-60);ctx.lineTo(40+60*k,-60);ctx.stroke()})}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(224,160,96,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}

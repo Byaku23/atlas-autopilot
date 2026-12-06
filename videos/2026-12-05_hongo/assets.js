@@ -1,0 +1,9 @@
+// ===== Reserva 40 · Hongo de Chernóbil — recursos =====
+const GLD='#9ad04a',GLD2='#d0f080',RED2='#e0503a',CYN='#7fd0e0',INK='#0a0e06',PNK='#ff6fa8',ORG='#ffb347',FUN='#1a1a1a';
+CAP.acc=GLD;
+const TX=(s,x,y,sz,col,t,t0,o={})=>mtext(s,x,y,sz,col,t,t0,Object.assign({stroke:'rgba(10,14,6,.92)',sw:Math.max(3.5,sz*.2)},o));
+function back(t,seed=2,tint='rgba(150,200,80,.12)'){bg('#0a0e08','#222a1c');glow(80,140,260,tint);glow(300,520,240,'rgba(154,208,74,.08)');dust(t,40,'rgba(235,245,215,.3)',seed,6,1.2,.35)}
+function reactor(x,y,s,t){tr(x,y,s,0,()=>{ctx.fillStyle='#5a5e58';ctx.strokeStyle='#2a2e28';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(-90,100);ctx.lineTo(-70,-20);ctx.quadraticCurveTo(0,-90,70,-20);ctx.lineTo(90,100);ctx.closePath();ctx.fill();ctx.stroke();ctx.fillStyle='#3a3e38';ctx.fillRect(-40,20,80,80);ctx.strokeStyle=ORG;ctx.lineWidth=3;for(let i=0;i<3;i++){ctx.beginPath();ctx.arc(0,-20,40+i*18+4*Math.sin(t*4+i),Math.PI*1.15,Math.PI*1.85);ctx.stroke()}})}
+function fungus(x,y,s,t,glo=0){tr(x,y,s,0,()=>{if(glo>0)glow(0,0,90,`rgba(154,208,74,${.4*glo})`);ctx.fillStyle=FUN;ctx.strokeStyle='#4a5a3a';ctx.lineWidth=3;for(let i=0;i<9;i++){const a=i*.7;circ(Math.cos(a)*24,Math.sin(a*1.3)*18,13+3*Math.sin(i),FUN,'#4a5a3a',2)}circ(0,0,20,FUN,'#6a7a5a',2);for(let i=0;i<5;i++){const a=i*1.26+t*.5;circ(Math.cos(a)*34,Math.sin(a)*28,2.5,'#9ad04a')}})}
+function sunleaf(x,y,s,t){tr(x,y,s,0,()=>{ctx.fillStyle='#5aa84a';ctx.strokeStyle='#2a5a22';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(0,40);ctx.quadraticCurveTo(-50,0,0,-50);ctx.quadraticCurveTo(50,0,0,40);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(0,40);ctx.lineTo(0,-30);ctx.stroke()})}
+function btn(x,y,s,lab,t,t0){if(t<t0)return;const q=eb((t-t0)/.4),w=Math.sin((t-t0)*8);tr(x,y,q*(1+.03*w),0,()=>{glow(0,0,110,'rgba(154,208,74,.35)');ctx.fillStyle=GLD;rr(-96,-24,192,48,24);ctx.fill();txt(lab,0,1,s,INK,{wt:'900'})})}
