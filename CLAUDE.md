@@ -12,6 +12,18 @@ voz Hache de ElevenLabs, animación propia en canvas, música y efectos sintetiz
 - Este proyecto es solo de videos para redes; no toques nada de otros proyectos de Johan.
 - Habla con Johan en español, claro y breve.
 
+## BANCO DE VIDEOS TERMINADOS (decidido por Johan 2026-12-06; REGLA PERMANENTE hasta que se agote; ANULA el «produce un video nuevo» de las tareas mañana y tarde)
+- Hay 50 videos ya terminados, en español (voz Hache), sin publicar, de Atlas del saber: `datos/banco.json` (estado `disponible`/`publicado`). Los archivos están en la rama `banco` (URLs raw.githubusercontent.com en el JSON). Los créditos de ElevenLabs se agotaron y se reinician el 2026-12-10, por eso hay que gastar el banco.
+- **Al empezar cada ejecución de mañana o tarde:** `python3 eng/banco.py estado`. Si quedan videos disponibles, NO produzcas uno nuevo (nada de investigar, ElevenLabs ni render): `python3 eng/banco.py siguiente` y publica ese.
+  1. `python3 eng/banco.py bajar N videos/<archivo>` debe decir IGUAL (huella del MP4 aprobado; si DISTINTO, no publiques y avisa).
+  2. Antiduplicados igual que el Paso 6 de PIPELINE.md (`getScheduledPosts`, `eng/antiduplicados.py reservar/confirmar` con la carpeta `videos/<archivo>`); si el tema ya está publicado/programado, marca ese video con `banco.py marcar` (nota «duplicado») y toma el siguiente.
+  3. Publica con el MP4 de la rama `banco` (`mp4_url`) y su portada, con el título y el texto del .txt, SOLO en las cuentas de Atlas del saber (nunca Casa moments ni cuentas personales/Byaku), horas fijas 12:00 (mañana) / 18:00 (tarde) NY o la siguiente libre, siguiendo el método de publicación vigente (Paso 6 de PIPELINE.md; si Metricool no tiene cupo, el flujo vidIQ de arriba).
+  4. Después: `python3 eng/banco.py marcar N --fecha <ISO> --planner <enlace>`, súbelo a git (rama main vía PR/commit que ya usa la tarea) y avisa a Johan: título, hora, redes, enlace para cancelar y cuántos quedan.
+  5. Si no pasa una comprobación o la publicación falla, no inventes: avisa a Johan y deja el video como `disponible`.
+- Animales: el banco ya está elegido; no apliques la regla 1/7 al banco, pero sí no publiques dos animales seguidos si hay otro disponible (el 50 es animal).
+- **Banco agotado (`BANCO AGOTADO`):** vuelve a producir normal (PIPELINE.md completo). Si ElevenLabs no tiene créditos, avisa a Johan (reinicio 2026-12-10).
+- Solo Sonnet/Haiku; Fable y Opus siguen prohibidos.
+
 ## ⚠ Publicación hasta el 2026-12-01 (decidido por Johan 2026-11-19; este bloque ANULA el Paso 6 de PIPELINE.md y el paso 3 del prompt de la tarea)
 - **NO uses Metricool** (plan gratis: 20/20 publicaciones del mes; vuelve a haber cupo el 1-dic-2026). No programes ahí.
 - **YouTube:** publica por vidIQ solo en el canal **Atlas del saber** (`platformAccountId` UC_jviohrsCwGW1CXN9a7Q6A, @atlasdelsaber23). Flujo: `vidiq_video_upload` (url del MP4 en la rama media) → `vidiq_social_post_draft_create` (privacyStatus public, publishAt 12:00 o 18:00 NY) → `vidiq_social_post_publish`. NUNCA publiques en cuentas "Byaku" (@byaku23, @byakuplayer, TikTok/Facebook "Byaku"): son su canal de GTA 6.
