@@ -373,6 +373,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-1044339950445115049",
    "fecha_programada": "2026-12-05T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/2026-12-05_geminidas.mp4"
+  },
+  {
+   "slug": "01_cuasar_mas_lejano",
+   "titulo": "El cuásar más lejano: una luz de 13.100 millones de años",
+   "mp4_sha256": "e975f046d08afddf07f249c31fd83b4f3d88b2709e9fd53e5e00a586027c321a",
+   "estado": "reservado",
+   "ts": "2026-12-06 13:45:30"
   }
  ]
 }
