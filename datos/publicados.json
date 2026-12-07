@@ -398,8 +398,11 @@
    "slug": "03_dedos_arrugados",
    "titulo": "¿Por qué se arrugan los dedos en el agua? La ciencia aún discute",
    "mp4_sha256": "6a5f29d9096951761fc545a860cba57ebab6ebff2ccde429ff17034786b67694",
-   "estado": "reservado",
-   "ts": "2026-12-07 13:47:46"
+   "estado": "programado",
+   "ts": "2026-12-07 13:47:46",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=3946023838113679123",
+   "fecha_programada": "2026-12-07T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/03_dedos_arrugados_hd.mp4"
   }
  ]
 }
