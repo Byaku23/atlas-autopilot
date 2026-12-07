@@ -388,8 +388,11 @@
    "slug": "02_ivan_el_terrible",
    "titulo": "Iván el Terrible se casó 6 veces: ¿qué pasó con sus esposas?",
    "mp4_sha256": "3792afd07450919ac9efe065e9a964640703a175ad3e4f37eb41bc5d80a74eee",
-   "estado": "reservado",
-   "ts": "2026-12-07 08:46:32"
+   "estado": "programado",
+   "ts": "2026-12-07 08:46:32",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-1412786215663548735",
+   "fecha_programada": "2026-12-07T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/02_ivan_el_terrible_hd.mp4"
   }
  ]
 }
