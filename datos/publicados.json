@@ -418,8 +418,11 @@
    "slug": "05_alejandria",
    "titulo": "Alejandría: ¿aparece la tumba perdida de un rey?",
    "mp4_sha256": "577e428bd7af48465863bfbc900390dcf6e78a121c5223bacca4591423afcb91",
-   "estado": "reservado",
-   "ts": "2026-12-08 13:47:27"
+   "estado": "programado",
+   "ts": "2026-12-08 13:47:27",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-6607252245872621291",
+   "fecha_programada": "2026-12-08T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/05_alejandria_hd.mp4"
   }
  ]
 }
