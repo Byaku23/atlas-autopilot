@@ -403,6 +403,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=3946023838113679123",
    "fecha_programada": "2026-12-07T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/03_dedos_arrugados_hd.mp4"
+  },
+  {
+   "slug": "04_gribshunden",
+   "titulo": "El barco de guerra que explotó en 1495 y sigue en el fondo del Báltico",
+   "mp4_sha256": "753f2c5b739f6e87cca4d59febfff6f16d6836a8323baa6a987202e5df46b9f5",
+   "estado": "reservado",
+   "ts": "2026-12-08 08:45:58"
   }
  ]
 }
