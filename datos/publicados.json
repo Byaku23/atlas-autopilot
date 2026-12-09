@@ -433,6 +433,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=6753398363195329866",
    "fecha_programada": "2026-12-09T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/06_estrella_belen_hd.mp4"
+  },
+  {
+   "slug": "07_estrecho_ormuz",
+   "titulo": "Estrecho de Ormuz: la historia de un paso de agua que mueve al mundo",
+   "mp4_sha256": "7237d022c44435a29721d8ae41998418d3f8fc017e680aa37f8f2cd944080a3d",
+   "estado": "reservado",
+   "ts": "2026-12-09 13:47:26"
   }
  ]
 }
