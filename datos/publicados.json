@@ -428,8 +428,11 @@
    "slug": "06_estrella_belen",
    "titulo": "¿Qué fue la Estrella de Belén? Lo que propuso Kepler",
    "mp4_sha256": "365ea9817dd901a7df8f5ae6a027939cb676815df859009dcedb721994206d66",
-   "estado": "reservado",
-   "ts": "2026-12-09 08:47:15"
+   "estado": "programado",
+   "ts": "2026-12-09 08:47:15",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=6753398363195329866",
+   "fecha_programada": "2026-12-09T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/06_estrella_belen_hd.mp4"
   }
  ]
 }
