@@ -448,8 +448,11 @@
    "slug": "08_djehuty_jardin",
    "titulo": "El jardín funerario más antiguo de Egipto, hallado en Luxor",
    "mp4_sha256": "47364d7ebbcaaf3cd5c06b1770b194f5324966d41fcdd8087dc502bc37a88ef9",
-   "estado": "reservado",
-   "ts": "2026-12-10 08:47:21"
+   "estado": "programado",
+   "ts": "2026-12-10 08:47:21",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-6093319318378757714",
+   "fecha_programada": "2026-12-10T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/08_djehuty_jardin_hd.mp4"
   }
  ]
 }
