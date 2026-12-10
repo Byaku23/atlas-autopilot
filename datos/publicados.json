@@ -453,6 +453,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-6093319318378757714",
    "fecha_programada": "2026-12-10T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/08_djehuty_jardin_hd.mp4"
+  },
+  {
+   "slug": "09_gaia_mapa_estelar",
+   "titulo": "Gaia: un mapa de casi 3.000 millones de objetos y 23 agujeros negros",
+   "mp4_sha256": "c4fc9ed137b895701d782d4397d9e12926dddb7168f941785be65cbbb2ee8701",
+   "estado": "reservado",
+   "ts": "2026-12-10 13:48:20"
   }
  ]
 }
