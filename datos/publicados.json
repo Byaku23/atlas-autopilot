@@ -478,8 +478,11 @@
    "slug": "11_puntas_envenenadas",
    "titulo": "Puntas de lanza con veneno de hace 125.000 años en Arabia",
    "mp4_sha256": "72715201aba7fcd46ca511692d7f581c70a066533ee4538b0204e4801662f090",
-   "estado": "reservado",
-   "ts": "2026-12-11 13:46:10"
+   "estado": "programado",
+   "ts": "2026-12-11 13:46:10",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-3498258891551718504",
+   "fecha_programada": "2026-12-11T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/11_puntas_envenenadas_hd.mp4"
   }
  ]
 }
