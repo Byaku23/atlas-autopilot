@@ -468,8 +468,11 @@
    "slug": "10_bao_estrella_devorada",
    "titulo": "«Bao»: la estrella que se tragó a otra",
    "mp4_sha256": "cff7db74b13c8a20cc3ae2877b6919e933613797658a12daabe608b6cd27d801",
-   "estado": "reservado",
-   "ts": "2026-12-11 08:45:33"
+   "estado": "programado",
+   "ts": "2026-12-11 08:45:33",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=3223643113970811470",
+   "fecha_programada": "2026-12-11T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/10_bao_estrella_devorada_hd.mp4"
   }
  ]
 }
