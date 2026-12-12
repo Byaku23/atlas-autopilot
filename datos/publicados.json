@@ -498,8 +498,11 @@
    "slug": "13_pensadores_cernavoda",
    "titulo": "Los Pensadores de Cernavodă: 7.000 años con la cabeza entre las manos",
    "mp4_sha256": "10ab5527ce2bd45375bae82e6f104cd39d2567dc86a43a1d170ef41fef83c339",
-   "estado": "reservado",
-   "ts": "2026-12-12 13:46:54"
+   "estado": "programado",
+   "ts": "2026-12-12 13:46:54",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=8965530038299672713",
+   "fecha_programada": "2026-12-12T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/13_pensadores_cernavoda_hd.mp4"
   }
  ]
 }
