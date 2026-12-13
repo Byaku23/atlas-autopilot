@@ -503,6 +503,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=8965530038299672713",
    "fecha_programada": "2026-12-12T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/13_pensadores_cernavoda_hd.mp4"
+  },
+  {
+   "slug": "14_ramses_ii_delta",
+   "titulo": "Dos estatuas gigantes de Ramsés II aparecen en el Delta del Nilo",
+   "mp4_sha256": "074733dcc6d2fa7c621985d93398024a5f3dd33ecd63eabaa3ff7b03703749fe",
+   "estado": "reservado",
+   "ts": "2026-12-13 08:47:19"
   }
  ]
 }
