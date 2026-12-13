@@ -518,8 +518,11 @@
    "slug": "15_wetapunga",
    "titulo": "El insecto gigante que volvió de la casi extinción",
    "mp4_sha256": "98e950eeebb7a05c2dbf00e9c7b0d43d0fc8dbe29c79bd45a8a5fbc9ef25c05f",
-   "estado": "reservado",
-   "ts": "2026-12-13 13:47:36"
+   "estado": "programado",
+   "ts": "2026-12-13 13:47:36",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=716746401532167635",
+   "fecha_programada": "2026-12-13T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/15_wetapunga_hd.mp4"
   }
  ]
 }
