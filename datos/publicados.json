@@ -523,6 +523,13 @@
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=716746401532167635",
    "fecha_programada": "2026-12-13T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/15_wetapunga_hd.mp4"
+  },
+  {
+   "slug": "16_mira_a_llamarada",
+   "titulo": "Mira A: la estrella que lanzó una explosión magnética",
+   "mp4_sha256": "e6e8ea4176e2c32c47d0186e731b7f569ccbbc5edee7fd30ceb147757b7c06f0",
+   "estado": "reservado",
+   "ts": "2026-12-14 13:48:13"
   }
  ]
 }
