@@ -204,10 +204,8 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada.txt",
-   "estado": "publicado",
-   "nota": "",
-   "fecha_programada": "2026-12-14T12:00:00-05:00",
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=1211472442451053152"
+   "estado": "disponible",
+   "nota": "2026-12-14 12:00 falló en Metricool (límite de la cuenta) en las 4 redes; no salió"
   },
   {
    "n": 17,
