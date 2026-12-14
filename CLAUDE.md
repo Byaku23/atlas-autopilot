@@ -26,6 +26,11 @@ voz Hache de ElevenLabs, animación propia en canvas, música y efectos sintetiz
 - **Banco agotado (`BANCO AGOTADO`):** vuelve a producir normal (PIPELINE.md completo). Si ElevenLabs no tiene créditos, avisa a Johan (reinicio 2026-12-10).
 - Solo Sonnet/Haiku; Fable y Opus siguen prohibidos.
 
+## Publicación por vidIQ hasta el 2026-12-31 (decidido por Johan 2026-12-14; ANULA el uso de Metricool en el Paso 6 y en el bloque del banco)
+- Metricool se quedó sin cupo en diciembre (falló el video de las 12:00 del 12-14). **Hasta el 2026-12-31 publica directo por vidIQ**, sin programar en Metricool: YouTube, Instagram, TikTok y Facebook de Atlas del saber, con las cuentas, el flujo y los valores del bloque vidIQ de abajo, a las 12:00 / 18:00 NY.
+- Antiduplicados: además de `eng/antiduplicados.py`, revisa `vidiq_social_post_list` (y `getScheduledPosts`). No reintentes en Metricool publicaciones fallidas.
+- **Desde el 2027-01-01** vuelve a Metricool (ahí debería renovarse el cupo); si vuelve a fallar por cupo, usa vidIQ y avisa a Johan.
+
 ## ⚠ Publicación hasta el 2026-12-01 (decidido por Johan 2026-11-19; este bloque ANULA el Paso 6 de PIPELINE.md y el paso 3 del prompt de la tarea)
 - **NO uses Metricool** (plan gratis: 20/20 publicaciones del mes; vuelve a haber cupo el 1-dic-2026). No programes ahí.
 - **YouTube:** publica por vidIQ solo en el canal **Atlas del saber** (`platformAccountId` UC_jviohrsCwGW1CXN9a7Q6A, @atlasdelsaber23). Flujo: `vidiq_video_upload` (url del MP4 en la rama media) → `vidiq_social_post_draft_create` (privacyStatus public, publishAt 12:00 o 18:00 NY) → `vidiq_social_post_publish`. NUNCA publiques en cuentas "Byaku" (@byaku23, @byakuplayer, TikTok/Facebook "Byaku"): son su canal de GTA 6.
