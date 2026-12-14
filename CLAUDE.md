@@ -13,6 +13,7 @@ voz Hache de ElevenLabs, animación propia en canvas, música y efectos sintetiz
 - Habla con Johan en español, claro y breve.
 
 ## BANCO DE VIDEOS TERMINADOS (decidido por Johan 2026-12-06; REGLA PERMANENTE hasta que se agote; ANULA el «produce un video nuevo» de las tareas mañana y tarde)
+- **Aviso 2026-12-14:** Metricool sin cupo del mes (las 4 redes dieron «account limit» a las 12:00 aunque `createScheduledPost` había funcionado). Hasta el 2027-01-01 publica con el flujo vidIQ. No reintentes en Metricool.
 - Hay 50 videos ya terminados, en español (voz Hache), sin publicar, de Atlas del saber: `datos/banco.json` (estado `disponible`/`publicado`). Los archivos están en la rama `banco` (URLs raw.githubusercontent.com en el JSON). Los créditos de ElevenLabs se agotaron y se reinician el 2026-12-10, por eso hay que gastar el banco.
 - **Al empezar cada ejecución de mañana o tarde:** `python3 eng/banco.py estado`. Si quedan videos disponibles, NO produzcas uno nuevo (nada de investigar, ElevenLabs ni render): `python3 eng/banco.py siguiente` y publica ese.
   1. `python3 eng/banco.py bajar N videos/<archivo>` debe decir IGUAL (huella del MP4 aprobado; si DISTINTO, no publiques y avisa).

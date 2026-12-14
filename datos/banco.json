@@ -204,8 +204,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/16_mira_a_llamarada.txt",
-   "estado": "disponible",
-   "nota": "2026-12-14 12:00 falló en Metricool (límite de la cuenta) en las 4 redes; no salió"
+   "estado": "publicado",
+   "nota": "12:00 falló en Metricool (sin cupo); reprogramado por vidIQ a las 18:00 del 2026-12-14",
+   "fecha_programada": "2026-12-14T18:00:00-05:00",
+   "plannerUrl": "vidiq:22d6b7ad-8137-455c-92a8-68a0d15bc2ff"
   },
   {
    "n": 17,
