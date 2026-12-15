@@ -543,6 +543,13 @@
    "plannerUrl": "vidiq:63c2167b-dd13-42f5-96ea-60c7ca518c2b",
    "fecha_programada": "2026-12-15T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/17_artemis_ii_hd.mp4"
+  },
+  {
+   "slug": "18_verica_rey_o_reina",
+   "titulo": "Verica: ¿la persona que llevó a Roma a invadir Britania era una mujer?",
+   "mp4_sha256": "23d48cd464b379045d3df3f5c99702b11190bface98b074f48d1bff9fc05eae6",
+   "estado": "reservado",
+   "ts": "2026-12-15 13:47:00"
   }
  ]
 }
