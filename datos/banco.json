@@ -217,8 +217,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/17_artemis_ii.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/17_artemis_ii_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/17_artemis_ii.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-15T12:00:00-05:00",
+   "plannerUrl": "vidiq:63c2167b-dd13-42f5-96ea-60c7ca518c2b"
   },
   {
    "n": 18,
