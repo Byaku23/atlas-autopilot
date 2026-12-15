@@ -230,8 +230,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/18_verica_rey_o_reina.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/18_verica_rey_o_reina_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/18_verica_rey_o_reina.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-15T18:00:00-05:00",
+   "plannerUrl": "vidiq:c157911d-25af-4344-a36c-d96e7e9d4c8d"
   },
   {
    "n": 19,
