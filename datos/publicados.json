@@ -563,6 +563,13 @@
    "plannerUrl": "vidiq:e94129ae-8fd9-4137-bbef-38bb54e1b615",
    "fecha_programada": "2026-12-17T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/19_cleopatra_la_serpiente_hd.mp4"
+  },
+  {
+   "slug": "20_pez_piedra_baikal",
+   "titulo": "El pez de piedra de 7.600 años enterrado junto al lago Baikal",
+   "mp4_sha256": "7172736ade7438f9902a3170d20685c10ccb58773b79bc857cb3dc9fdebad712",
+   "estado": "reservado",
+   "ts": "2026-12-18 08:47:03"
   }
  ]
 }
