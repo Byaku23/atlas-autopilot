@@ -578,8 +578,11 @@
    "slug": "21_pajaros_marfil",
    "titulo": "Dos pajaritos de marfil de hace 40.000 años (miden 2 cm)",
    "mp4_sha256": "92e4734fca32acf9bfd31764ac1b3bba74f1412fcb7f4d5a406bdc1f55a82857",
-   "estado": "reservado",
-   "ts": "2026-12-18 13:47:20"
+   "estado": "programado",
+   "ts": "2026-12-18 13:47:20",
+   "plannerUrl": "vidiq:postId=8d0d67b9-2360-49ef-95d4-d514a4098912",
+   "fecha_programada": "2026-12-18T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/21_pajaros_marfil_hd.mp4"
   }
  ]
 }
