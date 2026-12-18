@@ -573,6 +573,13 @@
    "plannerUrl": "vidiq:d81d46b4-ce70-493e-af94-33e8b1651cc3",
    "fecha_programada": "2026-12-18T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/20_pez_piedra_baikal_hd.mp4"
+  },
+  {
+   "slug": "21_pajaros_marfil",
+   "titulo": "Dos pajaritos de marfil de hace 40.000 años (miden 2 cm)",
+   "mp4_sha256": "92e4734fca32acf9bfd31764ac1b3bba74f1412fcb7f4d5a406bdc1f55a82857",
+   "estado": "reservado",
+   "ts": "2026-12-18 13:47:20"
   }
  ]
 }
