@@ -269,8 +269,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/21_pajaros_marfil.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/21_pajaros_marfil_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/21_pajaros_marfil.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-18T18:00:00-05:00",
+   "plannerUrl": "vidiq:postId=8d0d67b9-2360-49ef-95d4-d514a4098912"
   },
   {
    "n": 22,
