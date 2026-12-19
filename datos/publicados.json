@@ -588,8 +588,11 @@
    "slug": "22_europa_clipper",
    "titulo": "La sonda Europa Clipper pasó rozando la Tierra rumbo a Júpiter",
    "mp4_sha256": "c57cec68b65a1dd7d274426e3b81f1c94854483af89d3aa3ee45cab7d9f7bbce",
-   "estado": "reservado",
-   "ts": "2026-12-19 08:47:04"
+   "estado": "programado",
+   "ts": "2026-12-19 08:47:04",
+   "plannerUrl": "vidiq:e64250df-e4a7-470d-9fab-57e7cb223c8e",
+   "fecha_programada": "2026-12-19T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/22_europa_clipper_hd.mp4"
   }
  ]
 }
