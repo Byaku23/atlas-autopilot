@@ -282,8 +282,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/22_europa_clipper.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/22_europa_clipper_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/22_europa_clipper.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-19T12:00:00-05:00",
+   "plannerUrl": "vidiq:e64250df-e4a7-470d-9fab-57e7cb223c8e"
   },
   {
    "n": 23,
