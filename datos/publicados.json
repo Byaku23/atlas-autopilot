@@ -598,8 +598,11 @@
    "slug": "23_turingia_flecha",
    "titulo": "Hallan en Alemania a un hombre con una flecha clavada, bajo un parque eólico",
    "mp4_sha256": "0010e830b00aa68cf455753fbc92bb17caad904b8c510b1b336438c658431107",
-   "estado": "reservado",
-   "ts": "2026-12-19 13:47:16"
+   "estado": "programado",
+   "ts": "2026-12-19 13:47:16",
+   "plannerUrl": "vidiq:8edd70be-0da1-4f62-ab88-bf6cfb40f9f0",
+   "fecha_programada": "2026-12-19T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/23_turingia_flecha_hd.mp4"
   }
  ]
 }
