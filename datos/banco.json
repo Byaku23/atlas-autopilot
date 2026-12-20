@@ -319,8 +319,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/25_candado_ann_francis.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/25_candado_ann_francis_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/25_candado_ann_francis.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-20T12:00:00-05:00",
+   "plannerUrl": "vidiq:b02df79b-a2e6-4bb6-b511-8248ba860da1"
   },
   {
    "n": 26,
