@@ -618,8 +618,10 @@
    "slug": "26_galileo_telescopio",
    "titulo": "¿Fabricó Galileo un telescopio de cuatro lentes? Un manuscrito de 1666 lo sugiere",
    "mp4_sha256": "fda9382d962374b88c611771533ebf3059a35624bbc259a5759d479b0fab8448",
-   "estado": "reservado",
-   "ts": "2026-12-20 13:45:10"
+   "estado": "programado",
+   "ts": "2026-12-20 13:45:10",
+   "plannerUrl": null,
+   "fecha_programada": null
   }
  ]
 }
