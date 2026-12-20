@@ -613,6 +613,13 @@
    "plannerUrl": "vidiq:b02df79b-a2e6-4bb6-b511-8248ba860da1",
    "fecha_programada": "2026-12-20T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/25_candado_ann_francis_hd.mp4"
+  },
+  {
+   "slug": "26_galileo_telescopio",
+   "titulo": "¿Fabricó Galileo un telescopio de cuatro lentes? Un manuscrito de 1666 lo sugiere",
+   "mp4_sha256": "fda9382d962374b88c611771533ebf3059a35624bbc259a5759d479b0fab8448",
+   "estado": "reservado",
+   "ts": "2026-12-20 13:45:10"
   }
  ]
 }
