@@ -332,8 +332,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/26_galileo_telescopio.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/26_galileo_telescopio_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/26_galileo_telescopio.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-20T18:00:00-05:00",
+   "plannerUrl": "vidIQ postId 7e404ae7-8cdc-409a-95db-0ad0b929bc10"
   },
   {
    "n": 27,
