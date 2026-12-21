@@ -637,8 +637,11 @@
    "slug": "28_papas_lunares",
    "titulo": "¿Papas en la Luna? Las cultivaron en tierra lunar simulada",
    "mp4_sha256": "c94093c58ea88e49aea5300d3ec0c00d454038e6b9da194586ee6a03b7b5c017",
-   "estado": "reservado",
-   "ts": "2026-12-21 13:46:15"
+   "estado": "programado",
+   "ts": "2026-12-21 13:46:15",
+   "plannerUrl": "vidiq:a2a42586-ed0f-4a50-a1c6-1e980aa77b9e",
+   "fecha_programada": "2026-12-21T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/28_papas_lunares_hd.mp4"
   }
  ]
 }
