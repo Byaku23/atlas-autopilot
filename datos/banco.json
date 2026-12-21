@@ -345,8 +345,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/27_cuencos_ramla.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/27_cuencos_ramla_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/27_cuencos_ramla.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-21T12:00:00-05:00",
+   "plannerUrl": "vidiq:7070b9cf-7bac-44bf-b15f-6f5065a431d2"
   },
   {
    "n": 28,
