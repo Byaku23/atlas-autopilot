@@ -358,8 +358,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/28_papas_lunares.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/28_papas_lunares_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/28_papas_lunares.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-21T18:00:00-05:00",
+   "plannerUrl": "vidiq:a2a42586-ed0f-4a50-a1c6-1e980aa77b9e"
   },
   {
    "n": 29,
