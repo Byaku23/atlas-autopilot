@@ -384,8 +384,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/30_croacia_sumergida.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/30_croacia_sumergida_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/30_croacia_sumergida.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-22T18:00:00-05:00",
+   "plannerUrl": "vidIQ postId ff348e6a-779f-4b62-9e47-3bc3f04581b8 · https://www.youtube.com/watch?v=04zOfM9C6hU"
   },
   {
    "n": 31,
