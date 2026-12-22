@@ -371,8 +371,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/29_erectus_selva.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/29_erectus_selva_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/29_erectus_selva.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-22T12:00:00-05:00",
+   "plannerUrl": "vidiq:e22a59cc-178c-47c6-9352-d73c62400edc"
   },
   {
    "n": 30,
