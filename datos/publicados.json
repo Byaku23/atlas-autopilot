@@ -642,6 +642,13 @@
    "plannerUrl": "vidiq:a2a42586-ed0f-4a50-a1c6-1e980aa77b9e",
    "fecha_programada": "2026-12-21T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/28_papas_lunares_hd.mp4"
+  },
+  {
+   "slug": "29_erectus_selva",
+   "titulo": "Homo erectus vivía en la selva, no en la pradera",
+   "mp4_sha256": "826b6058b76595741f58e4359fff7db52e265ba696c2db0b7f71e76d16fd6b89",
+   "estado": "reservado",
+   "ts": "2026-12-22 08:48:18"
   }
  ]
 }
