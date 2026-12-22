@@ -657,8 +657,10 @@
    "slug": "30_croacia_sumergida",
    "titulo": "Hallan una construcción prehistórica bajo el mar en Croacia",
    "mp4_sha256": "d74ea36b4b2bf078f09008357d1a9768a7abe23b133c0bd2471b400f9af848e2",
-   "estado": "reservado",
-   "ts": "2026-12-22 13:48:42"
+   "estado": "programado",
+   "ts": "2026-12-22 13:48:42",
+   "plannerUrl": "https://www.youtube.com/watch?v=04zOfM9C6hU",
+   "fecha_programada": "2026-12-22T18:00:00-05:00"
   }
  ]
 }
