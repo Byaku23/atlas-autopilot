@@ -647,8 +647,11 @@
    "slug": "29_erectus_selva",
    "titulo": "Homo erectus vivía en la selva, no en la pradera",
    "mp4_sha256": "826b6058b76595741f58e4359fff7db52e265ba696c2db0b7f71e76d16fd6b89",
-   "estado": "reservado",
-   "ts": "2026-12-22 08:48:18"
+   "estado": "programado",
+   "ts": "2026-12-22 08:48:18",
+   "plannerUrl": "vidiq:e22a59cc-178c-47c6-9352-d73c62400edc",
+   "fecha_programada": "2026-12-22T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/29_erectus_selva_hd.mp4"
   }
  ]
 }
