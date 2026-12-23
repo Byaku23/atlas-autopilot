@@ -671,6 +671,13 @@
    "plannerUrl": "vidiq:9d10c324-e4b8-44e9-92c8-869befff585f",
    "fecha_programada": "2026-12-23T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/31_pictos_salmon_hd.mp4"
+  },
+  {
+   "slug": "32_dientes_alor",
+   "titulo": "Se quitaban dientes sanos a propósito hace 3.000 años",
+   "mp4_sha256": "5f86b4cb87aff7f631011565d1310cc050f3dd8b2023d0efc95a5313240ec180",
+   "estado": "reservado",
+   "ts": "2026-12-23 13:47:33"
   }
  ]
 }
