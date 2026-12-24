@@ -676,8 +676,11 @@
    "slug": "32_dientes_alor",
    "titulo": "Se quitaban dientes sanos a propósito hace 3.000 años",
    "mp4_sha256": "5f86b4cb87aff7f631011565d1310cc050f3dd8b2023d0efc95a5313240ec180",
-   "estado": "reservado",
-   "ts": "2026-12-24 08:48:52"
+   "estado": "programado",
+   "ts": "2026-12-24 08:48:52",
+   "plannerUrl": "vidiq:e6062e5b-5967-4ccc-83d1-ca4fc4e1fd38",
+   "fecha_programada": "2026-12-24T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/32_dientes_alor_hd.mp4"
   }
  ]
 }
