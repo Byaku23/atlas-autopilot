@@ -681,6 +681,13 @@
    "plannerUrl": "vidiq:e6062e5b-5967-4ccc-83d1-ca4fc4e1fd38",
    "fecha_programada": "2026-12-24T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/32_dientes_alor_hd.mp4"
+  },
+  {
+   "slug": "33_qin_armadura",
+   "titulo": "La armadura de hierro más antigua de China, junto a la tumba de Qin Shi Huang",
+   "mp4_sha256": "23c79f084718a90d175b8198702624184be72be041e092f22f1799495df769a0",
+   "estado": "reservado",
+   "ts": "2026-12-24 13:46:48"
   }
  ]
 }
