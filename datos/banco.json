@@ -423,8 +423,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/33_qin_armadura.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/33_qin_armadura_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/33_qin_armadura.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-24T18:00:00-05:00",
+   "plannerUrl": "vidiq:post/e80cf2c2-40c8-4e99-a6a8-9b2e29ad657c"
   },
   {
    "n": 34,
