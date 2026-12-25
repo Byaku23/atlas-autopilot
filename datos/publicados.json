@@ -706,8 +706,11 @@
    "slug": "35_hielo_genomas",
    "titulo": "La Edad de Hielo no aisló a los europeos: ADN de Francia",
    "mp4_sha256": "f068d8312959d7bfa8b7f56f8566ad0f3fc99698ef1e033d0e0ef7ceb8ccc773",
-   "estado": "reservado",
-   "ts": "2026-12-25 13:47:18"
+   "estado": "programado",
+   "ts": "2026-12-25 13:47:18",
+   "plannerUrl": "vidiq:post/134a4c10-9acf-4a42-9fae-05505c492006",
+   "fecha_programada": "2026-12-25T23:00:00Z",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/35_hielo_genomas_hd.mp4"
   }
  ]
 }
