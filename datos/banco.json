@@ -449,8 +449,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/35_hielo_genomas.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/35_hielo_genomas_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/35_hielo_genomas.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-25T23:00:00Z",
+   "plannerUrl": "vidiq:post/134a4c10-9acf-4a42-9fae-05505c492006"
   },
   {
    "n": 36,
