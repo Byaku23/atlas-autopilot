@@ -691,6 +691,13 @@
    "plannerUrl": "vidiq:post/e80cf2c2-40c8-4e99-a6a8-9b2e29ad657c",
    "fecha_programada": "2026-12-24T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/33_qin_armadura_hd.mp4"
+  },
+  {
+   "slug": "34_perge_estatua",
+   "titulo": "Hallan una estatua romana de mujer de 1.800 años en Perge",
+   "mp4_sha256": "07b1e92b91fb254976692871f335b9596e2050c654d60b316187829d1227bcdb",
+   "estado": "reservado",
+   "ts": "2026-12-25 08:48:05"
   }
  ]
 }
