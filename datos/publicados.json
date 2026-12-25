@@ -696,8 +696,11 @@
    "slug": "34_perge_estatua",
    "titulo": "Hallan una estatua romana de mujer de 1.800 años en Perge",
    "mp4_sha256": "07b1e92b91fb254976692871f335b9596e2050c654d60b316187829d1227bcdb",
-   "estado": "reservado",
-   "ts": "2026-12-25 08:48:05"
+   "estado": "programado",
+   "ts": "2026-12-25 08:48:05",
+   "plannerUrl": "vidiq:post/ce96bf55-39e2-4d2a-9863-1eff117c6f1c",
+   "fecha_programada": "2026-12-25T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/34_perge_estatua_hd.mp4"
   }
  ]
 }
