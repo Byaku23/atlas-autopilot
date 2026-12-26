@@ -475,8 +475,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/37_stonehenge_altar.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/37_stonehenge_altar_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/37_stonehenge_altar.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-26T18:00:00-05:00",
+   "plannerUrl": "vidiq:e768c88a-6729-4d89-9835-c4f92ffe8936"
   },
   {
    "n": 38,
