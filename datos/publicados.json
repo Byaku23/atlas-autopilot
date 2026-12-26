@@ -726,8 +726,11 @@
    "slug": "37_stonehenge_altar",
    "titulo": "La piedra del altar de Stonehenge sigue sin hogar",
    "mp4_sha256": "e9fa158a4b57d4045ca7010fc1996debcd22a7c8db2e2720e2b7e035e8a687b8",
-   "estado": "reservado",
-   "ts": "2026-12-26 13:47:06"
+   "estado": "programado",
+   "ts": "2026-12-26 13:47:06",
+   "plannerUrl": "vidiq:e768c88a-6729-4d89-9835-c4f92ffe8936",
+   "fecha_programada": "2026-12-26T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/37_stonehenge_altar_hd.mp4"
   }
  ]
 }
