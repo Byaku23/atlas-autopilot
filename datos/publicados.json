@@ -731,6 +731,13 @@
    "plannerUrl": "vidiq:e768c88a-6729-4d89-9835-c4f92ffe8936",
    "fecha_programada": "2026-12-26T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/37_stonehenge_altar_hd.mp4"
+  },
+  {
+   "slug": "38_cannabis_siberia",
+   "titulo": "La prueba más antigua de consumo de cannabis: una tumba siberiana de hace 2.800 años",
+   "mp4_sha256": "911b97e34814f635c0fe355b7fe6d313946771f047ea115c73dcfc004256fd20",
+   "estado": "reservado",
+   "ts": "2026-12-27 08:47:21"
   }
  ]
 }
