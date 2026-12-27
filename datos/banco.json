@@ -501,8 +501,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/39_linajes_china.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/39_linajes_china_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/39_linajes_china.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-27T18:00:00-05:00",
+   "plannerUrl": "vidiq:3dd5cc93-550d-4165-a4b9-27cc0daec46e"
   },
   {
    "n": 40,
