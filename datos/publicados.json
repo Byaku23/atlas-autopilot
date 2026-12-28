@@ -756,8 +756,11 @@
    "slug": "40_hongo_chernobil",
    "titulo": "El hongo negro de Chernóbil que quizá \"come\" radiación",
    "mp4_sha256": "019e3c81c8b9f2532fcaa908ba72910ce43909c040cf41b4c04f966cdcf42d2d",
-   "estado": "reservado",
-   "ts": "2026-12-28 08:46:58"
+   "estado": "programado",
+   "ts": "2026-12-28 08:46:58",
+   "plannerUrl": "vidiq:022ccaab-db04-4495-9fce-7836d93315ae",
+   "fecha_programada": "2026-12-28T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/40_hongo_chernobil_hd.mp4"
   }
  ]
 }
