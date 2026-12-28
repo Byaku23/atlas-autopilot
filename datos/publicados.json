@@ -761,6 +761,13 @@
    "plannerUrl": "vidiq:022ccaab-db04-4495-9fce-7836d93315ae",
    "fecha_programada": "2026-12-28T12:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/40_hongo_chernobil_hd.mp4"
+  },
+  {
+   "slug": "41_lepra_barco",
+   "titulo": "Enterrado en un barco con una cepa de lepra nunca vista en Europa",
+   "mp4_sha256": "1ce8a24f797401956f114a629aa4e6199d6076b7abd1022c0fce3ff02764d8ad",
+   "estado": "reservado",
+   "ts": "2026-12-28 13:46:22"
   }
  ]
 }
