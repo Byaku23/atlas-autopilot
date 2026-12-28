@@ -766,8 +766,11 @@
    "slug": "41_lepra_barco",
    "titulo": "Enterrado en un barco con una cepa de lepra nunca vista en Europa",
    "mp4_sha256": "1ce8a24f797401956f114a629aa4e6199d6076b7abd1022c0fce3ff02764d8ad",
-   "estado": "reservado",
-   "ts": "2026-12-28 13:46:22"
+   "estado": "programado",
+   "ts": "2026-12-28 13:46:22",
+   "plannerUrl": "vidiq:b144a5f0-5cde-48c7-ae8c-e86911d14ae9",
+   "fecha_programada": "2026-12-28T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/41_lepra_barco_hd.mp4"
   }
  ]
 }
