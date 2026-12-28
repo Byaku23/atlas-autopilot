@@ -527,8 +527,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/41_lepra_barco.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/41_lepra_barco_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/41_lepra_barco.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-28T18:00:00-05:00",
+   "plannerUrl": "vidiq:b144a5f0-5cde-48c7-ae8c-e86911d14ae9"
   },
   {
    "n": 42,
