@@ -514,8 +514,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/40_hongo_chernobil.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/40_hongo_chernobil_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/40_hongo_chernobil.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-28T12:00:00-05:00",
+   "plannerUrl": "vidiq:022ccaab-db04-4495-9fce-7836d93315ae"
   },
   {
    "n": 41,
