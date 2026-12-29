@@ -12,13 +12,18 @@ voz Hache de ElevenLabs, animación propia en canvas, música y efectos sintetiz
 - Este proyecto es solo de videos para redes; no toques nada de otros proyectos de Johan.
 - Habla con Johan en español, claro y breve.
 
+## Portada con contenido (decidido por Johan 2026-12-29; REGLA PERMANENTE, aplica a producción diaria, banco, reserva y cola)
+- El inicio del video es un cuadro casi vacío y en las redes quedaba sin portada. **Nunca crees imágenes nuevas:** la portada es un fotograma del propio video con contenido (título/elemento visible), elegido con `python3 eng/portada.py VIDEO.mp4 portada.jpg --incrustar VIDEO_pub.mp4`.
+- Se publica SIEMPRE el `_pub.mp4` (primer cuadro = ese fotograma) en Instagram, TikTok, Facebook y YouTube; en YouTube además `thumbnailImageId` con el JPG (vidIQ no ofrece portada en las otras tres) y en Metricool `videoThumbnailUrl`. Para el banco, `eng/hd.sh` ya lo hace solo y deja `<archivo>_hd_portada.jpg`.
+- Reserva/cola: antes de programar un video viejo sin esto, pásalo por el script. Revisa el JPG con Read: nada de cuadros vacíos.
+
 ## BANCO DE VIDEOS TERMINADOS (decidido por Johan 2026-12-06; REGLA PERMANENTE hasta que se agote; ANULA el «produce un video nuevo» de las tareas mañana y tarde)
 - **Aviso 2026-12-14:** Metricool sin cupo del mes (las 4 redes dieron «account limit» a las 12:00 aunque `createScheduledPost` había funcionado). Hasta el 2027-01-01 publica con el flujo vidIQ. No reintentes en Metricool.
 - Hay 50 videos ya terminados, en español (voz Hache), sin publicar, de Atlas del saber: `datos/banco.json` (estado `disponible`/`publicado`). Los archivos están en la rama `banco` (URLs raw.githubusercontent.com en el JSON). Los créditos de ElevenLabs se agotaron y se reinician el 2026-12-10, por eso hay que gastar el banco.
 - **Al empezar cada ejecución de mañana o tarde:** `python3 eng/banco.py estado`. Si quedan videos disponibles, NO produzcas uno nuevo (nada de investigar, ElevenLabs ni render): `python3 eng/banco.py siguiente` y publica ese.
   1. `python3 eng/banco.py bajar N videos/<archivo>` debe decir IGUAL (huella del MP4 aprobado; si DISTINTO, no publiques y avisa).
   2. Antiduplicados igual que el Paso 6 de PIPELINE.md (`getScheduledPosts`, `eng/antiduplicados.py reservar/confirmar` con la carpeta `videos/<archivo>`); si el tema ya está publicado/programado, marca ese video con `banco.py marcar` (nota «duplicado») y toma el siguiente.
-  2b. **Calidad Instagram (2026-12-06):** los MP4 del banco son 720×1280 a ~1 Mbps y Instagram los recomprime hasta verse mal. Tras comprobar IGUAL, `bash eng/hd.sh videos/<archivo>/<archivo>.mp4 videos/<archivo>/<archivo>_hd.mp4` y publica ese `_hd.mp4` (alójalo con `eng/publicar_media.sh`) en TODAS las redes.
+  2b. **Calidad Instagram (2026-12-06):** los MP4 del banco son 720×1280 a ~1 Mbps y Instagram los recomprime hasta verse mal. Tras comprobar IGUAL, `bash eng/hd.sh videos/<archivo>/<archivo>.mp4 videos/<archivo>/<archivo>_hd.mp4` y publica ese `_hd.mp4` (alójalo con `eng/publicar_media.sh`) en TODAS las redes. `hd.sh` ya le pone la portada con contenido como primer cuadro (ver «Portada con contenido») y crea `_hd_portada.jpg` para la miniatura de YouTube.
   3. Publica con el MP4 de la rama `banco` (`mp4_url`) y su portada, con el título y el texto del .txt, SOLO en las cuentas de Atlas del saber (nunca Casa moments ni cuentas personales/Byaku), horas fijas 12:00 (mañana) / 18:00 (tarde) NY o la siguiente libre, siguiendo el método de publicación vigente (Paso 6 de PIPELINE.md; si Metricool no tiene cupo, el flujo vidIQ de arriba).
   4. Después: `python3 eng/banco.py marcar N --fecha <ISO> --planner <enlace>`, súbelo a git (rama main vía PR/commit que ya usa la tarea) y avisa a Johan: título, hora, redes, enlace para cancelar y cuántos quedan.
   5. Si no pasa una comprobación o la publicación falla, no inventes: avisa a Johan y deja el video como `disponible`.

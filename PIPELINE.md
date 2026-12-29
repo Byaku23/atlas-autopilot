@@ -85,10 +85,10 @@ bash eng/producir.sh videos/<carpeta> NOMBRE                # render final SOLO 
 La caché (`eng/cache.py`) compara el contenido de guion, voz, escenas, audio, motor y configuración: si algo cambió, rehace esa
 etapa y las siguientes; si no, la salta. No uses `--forzar` salvo sospecha fundada. Nunca repitas un render completo sin mirar
 antes `python3 eng/cache.py videos/<carpeta> estado`. `eng/verificar.sh` (incluido) comprueba formato, duración, audio y volumen.
-Saca una hoja de fotogramas del MP4 final y revísala. Portada: un JPG 1080×1920 del cuadro más fuerte.
+Saca una hoja de fotogramas del MP4 final y revísala. Portada (regla de Johan 2026-12-29): el inicio del video es un cuadro casi vacío y Instagram/TikTok/Facebook usan el primer cuadro como portada. NO crees imágenes nuevas: `python3 eng/portada.py videos/<carpeta>/NOMBRE.mp4 videos/<carpeta>/portada.jpg --incrustar videos/<carpeta>/NOMBRE_pub.mp4` elige un fotograma CON contenido del propio video (título/elemento visible), guarda el JPG (miniatura de YouTube) y crea `NOMBRE_pub.mp4`, igual pero con ese cuadro como primer cuadro (+0,07 s). Mira el JPG con Read; si está vacío o a medias, repite con `--desde/--hasta`. **Publica `NOMBRE_pub.mp4` en TODAS las redes** (es el archivo del que se calcula la huella del Paso 6).
 
 ## Paso 6 — Alojar y programar
-1. `bash eng/publicar_media.sh videos/<carpeta>/NOMBRE.mp4 videos/<carpeta>/portada.jpg` → URLs públicas.
+1. `bash eng/publicar_media.sh videos/<carpeta>/NOMBRE_pub.mp4 videos/<carpeta>/portada.jpg` (siempre el `_pub.mp4` con portada del Paso 5) → URLs públicas.
    Comprueba con `curl -r 0-1000 -o /dev/null -w "%{http_code}"` que la URL del MP4 responde 200/206.
    **Huella (obligatorio, para TODAS las redes):** `python3 eng/antiduplicados.py verificar videos/<carpeta> --url <URL del MP4>` debe decir IGUAL; si dice DISTINTO, no publiques en ninguna red (así IG/TikTok/FB/YouTube reciben exactamente el mismo archivo aprobado). Si subes a una red por otra vía (a mano o recuperación), usa siempre ese mismo archivo y esa URL. Al confirmar añade `--mp4-url <URL>` para dejar constancia.
 2. Hora (decidido por Johan 2026-11-19): **publica a diario a las 12:00 y 18:00 NY** (mañana → 12:00, tarde → 18:00; si esa franja ya pasó o está ocupada, usa la misma franja del día siguiente; no inventes otras horas ni las de `getBestTimeToPost`). Además: nunca en el pasado; ≥2 h desde ahora; ≥5 h de otro video
@@ -99,12 +99,14 @@ Saca una hoja de fotogramas del MP4 final y revísala. Portada: un JPG 1080×192
    b) `python3 eng/antiduplicados.py reservar videos/<carpeta> --titulo "<título>"` → debe decir RESERVADO (si dice DUPLICADO, para).
    c) `createScheduledPost`; si funciona: `python3 eng/antiduplicados.py confirmar videos/<carpeta> --planner <plannerUrl> --fecha <ISO>`;
       si falla del todo: `... liberar videos/<carpeta>`. Luego `createScheduledPost` (blogId 7523723) con providers instagram + tiktok + youtube + facebook, media [URL del MP4],
-   `videoThumbnailUrl` = URL de la portada solo si aplica, `instagramData` {type: "REEL", isAiGenerated: true},
+   `videoThumbnailUrl` = URL de la portada (siempre; el offset del fotograma se imprime como PORTADA_OFFSET_MS), `instagramData` {type: "REEL", isAiGenerated: true},
    `tiktokData` {isAigc: true, title}, `facebookData` {type: "REEL", title}, `youtubeData` {title, type: "short",
    privacy: "public", madeForKids: false, isAiGeneratedContent: true}, `publicationDate` con zona America/New_York.
    Si una red da error, reinténtalo una vez solo para esa red; si sigue fallando, avisa a Johan cuál falló.
 5. Actualiza `datos/temas.json` (tema, fecha, plannerUrl), marca la idea en `datos/ideas.md` con [x] y la fecha,
    commit + push de la carpeta del video (sin MP4 ni .wav) y de `datos/` a `main`.
+
+**Portada por red en vidIQ:** vidIQ solo deja elegir miniatura en YouTube (`thumbnailImageId`: sube el `portada.jpg` con `vidiq_upload_image` y pásalo). Instagram, TikTok y Facebook no tienen campo de portada: usan el primer cuadro, por eso el `_pub.mp4` lo trae ya puesto. En Metricool usa además `videoThumbnailUrl`.
 
 ## Paso 7 — Avisar a Johan
 `SendUserFile` con el MP4 y `SendUserMessage` con: tema y por qué se eligió, texto publicado, título, **fecha y hora
