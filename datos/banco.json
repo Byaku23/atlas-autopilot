@@ -540,8 +540,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/42_swift_cae.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/42_swift_cae_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/42_swift_cae.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-29T12:00:00-05:00",
+   "plannerUrl": "vidiq:8a5c3a0d-4881-438b-8f0f-87833b9ba479"
   },
   {
    "n": 43,

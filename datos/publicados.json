@@ -771,6 +771,16 @@
    "plannerUrl": "vidiq:b144a5f0-5cde-48c7-ae8c-e86911d14ae9",
    "fecha_programada": "2026-12-28T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/41_lepra_barco_hd.mp4"
+  },
+  {
+   "slug": "42_swift_cae",
+   "titulo": "Cae el telescopio Swift de la NASA tras 22 años en órbita",
+   "mp4_sha256": "569994efe5fd435fa09691a533e76b98dd884924bbc73f6116dd824c97bb5b63",
+   "estado": "programado",
+   "ts": "2026-12-29 08:47:28",
+   "plannerUrl": "vidiq:8a5c3a0d-4881-438b-8f0f-87833b9ba479",
+   "fecha_programada": "2026-12-29T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/42_swift_cae_hd.mp4"
   }
  ]
 }
