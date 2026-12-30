@@ -791,6 +791,13 @@
    "plannerUrl": "vidiq:9808aa2f-4ef8-4a84-ac70-87ab125f4bf4",
    "fecha_programada": "2026-12-29T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/43_gran_canon_japon_hd.mp4"
+  },
+  {
+   "slug": "44_marte_terremoto",
+   "titulo": "Un terremoto en Marte sacude el mayor cañón del sistema solar",
+   "mp4_sha256": "3bba0cf75f7b0a7cc2fd08c9ff892bd5e4877038772823d1e780542cc59aeeb3",
+   "estado": "reservado",
+   "ts": "2026-12-30 08:47:16"
   }
  ]
 }
