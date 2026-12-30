@@ -566,8 +566,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/44_marte_terremoto.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/44_marte_terremoto_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/44_marte_terremoto.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-30T12:00:00-05:00",
+   "plannerUrl": "vidiq:post/eae1a700-ff6b-42e6-b37d-21460394168d"
   },
   {
    "n": 45,
