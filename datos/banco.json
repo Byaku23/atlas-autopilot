@@ -579,8 +579,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/45_hebilla_ucrania.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/45_hebilla_ucrania_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/45_hebilla_ucrania.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-30T18:00:00-05:00",
+   "plannerUrl": "vidiq:post/f25608ca-48fc-4149-b3b2-4b75c96d2594"
   },
   {
    "n": 46,
