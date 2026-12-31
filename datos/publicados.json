@@ -816,8 +816,11 @@
    "slug": "46_ultraprocesados",
    "titulo": "Dos semanas de ultraprocesados y el cerebro de los jóvenes",
    "mp4_sha256": "61bbd43f5f5dbea9e0c4e0835150f96b3da1053268741f0eee991455b2358aea",
-   "estado": "reservado",
-   "ts": "2026-12-31 13:45:10"
+   "estado": "programado",
+   "ts": "2026-12-31 13:45:10",
+   "plannerUrl": "vidiq:post/cc922b4d-9ef8-4d93-932d-833e7e4c8eb7",
+   "fecha_programada": "2026-12-31T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/46_ultraprocesados_hd.mp4"
   }
  ]
 }
