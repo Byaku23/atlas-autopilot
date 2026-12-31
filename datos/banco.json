@@ -592,8 +592,10 @@
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/46_ultraprocesados.mp4",
    "portada_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/46_ultraprocesados_portada.jpg",
    "txt_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/banco/46_ultraprocesados.txt",
-   "estado": "disponible",
-   "nota": ""
+   "estado": "publicado",
+   "nota": "",
+   "fecha_programada": "2026-12-31T18:00:00-05:00",
+   "plannerUrl": "vidiq:post/cc922b4d-9ef8-4d93-932d-833e7e4c8eb7"
   },
   {
    "n": 47,
