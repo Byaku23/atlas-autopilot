@@ -836,8 +836,11 @@
    "slug": "48_gorilas_escalera",
    "titulo": "Dos gorilas se hicieron una escalera con su cuerpo para alcanzar comida",
    "mp4_sha256": "474b90e4f66a17972c8c89c7a893e5878e487e63103437441bc00c0cbf913d5e",
-   "estado": "reservado",
-   "ts": "2027-01-01 13:47:22"
+   "estado": "programado",
+   "ts": "2027-01-01 13:47:22",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-5414487866490926870",
+   "fecha_programada": "2027-01-01T18:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/48_gorilas_escalera_hd.mp4"
   }
  ]
 }
