@@ -826,8 +826,11 @@
    "slug": "47_marte_meteorito",
    "titulo": "Teghaza 001: un meteorito de Marte de más de 4.100 millones de años",
    "mp4_sha256": "fdc293a45b5148c619a659b99969a552060527e0128e3649dad68f0746cd61a9",
-   "estado": "reservado",
-   "ts": "2027-01-01 08:48:49"
+   "estado": "programado",
+   "ts": "2027-01-01 08:48:49",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=-5818576835818270987",
+   "fecha_programada": "2027-01-01T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/47_marte_meteorito_hd.mp4"
   }
  ]
 }
