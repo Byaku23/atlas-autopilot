@@ -821,6 +821,13 @@
    "plannerUrl": "vidiq:post/cc922b4d-9ef8-4d93-932d-833e7e4c8eb7",
    "fecha_programada": "2026-12-31T18:00:00-05:00",
    "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/46_ultraprocesados_hd.mp4"
+  },
+  {
+   "slug": "47_marte_meteorito",
+   "titulo": "Teghaza 001: un meteorito de Marte de más de 4.100 millones de años",
+   "mp4_sha256": "fdc293a45b5148c619a659b99969a552060527e0128e3649dad68f0746cd61a9",
+   "estado": "reservado",
+   "ts": "2027-01-01 08:48:49"
   }
  ]
 }
