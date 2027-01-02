@@ -1,0 +1,5 @@
+CUENTA DESTINO: Atlas del saber (NO Casa moments). NO PUBLICADO.
+TÍTULO: Un programa reveló un planeta escondido en imágenes del telescopio Webb
+TEXTO: El planeta se llama 51 Eridani b, un gigante que ya habían visto telescopios en tierra, pero no se distinguía en las imágenes del Webb: el brillo de su estrella lo tapaba (un exoplaneta puede ser hasta 100.000 veces más tenue). Un equipo de la Universidad Northwestern, liderado por Jason Wang, creó el método FLIP, que combina física y aprendizaje automático para quitar ese resplandor. Se publicó en Nature en noviembre de 2026 y, según sus autores, podría mejorar la sensibilidad hasta 15 veces. ¿Tú crees que así descubriremos más mundos escondidos? #webb #exoplanetas #astronomia #ciencia #curiosidades
+FUENTES: Sky at Night Magazine (6-nov-2026) y Live Science sobre el estudio en Nature (Jason Wang y Rodrigo Ferrer-Chavez, Northwestern).
+NOTAS: No es un descubrimiento nuevo del planeta; el video lo dice. El "hasta 15 veces" es afirmación de los autores. Sin mapa. Voz Hache en español verificada.
