@@ -846,8 +846,11 @@
    "slug": "49_webb_planeta_oculto",
    "titulo": "Un programa reveló un planeta escondido en imágenes del telescopio Webb",
    "mp4_sha256": "9f4839a38b52738d520dfd764f5ce239021018b78c8689831de68e7658c5e57e",
-   "estado": "reservado",
-   "ts": "2027-01-02 08:48:17"
+   "estado": "programado",
+   "ts": "2027-01-02 08:48:17",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7523723&openWithPostUuid=1196293333067907800",
+   "fecha_programada": "2027-01-02T12:00:00-05:00",
+   "mp4_url": "https://raw.githubusercontent.com/Byaku23/atlas-autopilot/media/49_webb_planeta_oculto_hd.mp4"
   }
  ]
 }
